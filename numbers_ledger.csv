@@ -1,0 +1,149 @@
+claim,value,source_output_file
+Primary predicted HR (LDL-equivalence scaling),0.903 (0.861-0.931),analysis/locked/translation_locked.tsv
+Primary predicted vs observed P,0.0646,analysis/locked/translation_locked.tsv
+Primary estimated power,0.368,analysis/locked/translation_locked.tsv
+Lifelong predicted HR,0.7806 (0.7426-0.8203),analysis/locked/translation_locked.tsv
+Lifelong vs observed P,7.40e-05,analysis/locked/translation_locked.tsv
+LDL-equivalence fraction rho,0.41035,analysis/locked/reversibility.json
+Fraction estimated from observed HR,-0.079 (-0.590 to 0.422),analysis/locked/reversibility.json
+Fraction at observed lower CI (MACE),0.4254,analysis/locked/reversibility.json
+Design assumption as fraction of lifelong effect,0.8758,v3work/out/v3_extras.json
+"Fraction at observed lower CI, range across 28 specifications",0.276-0.559,v3work/out/v3_extras.json
+"Upper CI of estimated fraction, range across 28 specifications",0.271-0.554,v3work/out/v3_extras.json
+"Design fraction, range across 28 specifications",0.568-1.151,v3work/out/v3_extras.json
+Upper bound below design fraction in every specification,True,v3work/out/v3_extras.json
+Sensitivity specifications of 4-point MACE,28,v3work/out/v3_extras.json
+Sensitivity specifications with unadjusted P<0.05,9,v3work/out/v3_extras.json
+Sensitivity specifications significant after Holm,"2: Lifelong (no scaling); Protocol 4.1 rule of thumb (20% per 75 mg/dL, linear)",v3work/out/v3_extras.json
+"Primary vs observed P, simulation-based check",0.05773,v3work/out/v3_extras.json
+"Lifelong vs observed P, simulation-based check",0.00008,v3work/out/v3_extras.json
+Design-share range and primary,0.568-1.151; primary 0.876,v3work/out/v3_extras.json
+Attenuation factor at which lifelong vs observed P reaches 0.05,0.422,v3work/out/v3_extras.json
+"Observed vs design assumption 0.805: Full population, 4-point MACE",1.02 (0.90-1.15); P=0.000153,v3work/out/design_tests.tsv
+"Observed vs design assumption 0.805: Lp(a) >=90 mg/dL subpopulation, 4-point MACE",1.00 (0.87-1.15); P=0.002308,v3work/out/design_tests.tsv
+Observed vs design assumption 0.805: Coronary composite,0.97 (0.85-1.12); P=0.008058,v3work/out/design_tests.tsv
+Observed vs design assumption 0.805: On-treatment MACE,0.98 (0.85-1.12); P=0.005184,v3work/out/design_tests.tsv
+Specification: 4-point MACE; FinnGen CHD+stroke IVW; LDL rule; 144.1 nmol/L,HR 0.903 (0.861-0.931); P=0.0646; Holm P=0.0646,v3work/out/sensitivity_all_with_holm.tsv
+Specification: Coronary composite; FinnGen CHD IVW; LDL rule; 144.1 nmol/L,HR 0.876 (0.821-0.912); P=0.1743; Holm P=0.5230,v3work/out/sensitivity_all_with_holm.tsv
+Specification: Stroke; FinnGen stroke IVW; LDL rule; 144.1 nmol/L,HR 0.951 (0.923-0.971); P=0.4093; Holm P=0.5230,v3work/out/sensitivity_all_with_holm.tsv
+Specification: Myocardial infarction; FinnGen MI IVW; LDL rule; 144.1 nmol/L,HR 0.849 (0.786-0.892); P=0.1194; Holm P=0.4775,v3work/out/sensitivity_all_with_holm.tsv
+"Specification: On-treatment MACE; 169.0 nmol/L, no discontinuation",HR 0.888 (0.839-0.920); P=0.1826; Holm P=0.5230,v3work/out/sensitivity_all_with_holm.tsv
+Specification: Lifelong (no scaling),HR 0.781 (0.743-0.820); P=0.0001; Holm P=0.0021,v3work/out/sensitivity_all_with_holm.tsv
+"Specification: LDL rule, Ference 2012 x CTT",HR 0.925 (0.903-0.943); P=0.1232; Holm P=0.9909,v3work/out/sensitivity_all_with_holm.tsv
+Specification: Cumulative exposure,HR 0.990 (0.988-0.992); P=0.6371; Holm P=0.9909,v3work/out/sensitivity_all_with_holm.tsv
+"Specification: Protocol 4.1 rule of thumb (20% per 75 mg/dL, linear)",HR 0.821 (0.818-0.824); P=0.0005; Holm P=0.0141,v3work/out/sensitivity_all_with_holm.tsv
+Specification: Geometric time-averaged post-baseline difference (164.2 nmol/L),HR 0.891 (0.843-0.922); P=0.0418; Holm P=0.9034,v3work/out/sensitivity_all_with_holm.tsv
+"Specification: On treatment, no discontinuation (169.0 x 1.00)",HR 0.888 (0.839-0.920); P=0.0376; Holm P=0.8648,v3work/out/sensitivity_all_with_holm.tsv
+"Specification: AE-driven stops only, 20.6%, even timing",HR 0.899 (0.854-0.927); P=0.0550; Holm P=0.9909,v3work/out/sensitivity_all_with_holm.tsv
+"Specification: Any-reason stops 35.1%, even timing",HR 0.906 (0.865-0.933); P=0.0715; Holm P=0.9909,v3work/out/sensitivity_all_with_holm.tsv
+"Specification: 35.1%, constant hazard",HR 0.908 (0.867-0.934); P=0.0748; Holm P=0.9909,v3work/out/sensitivity_all_with_holm.tsv
+"Specification: 35.1%, front-loaded (Weibull k=0.5)",HR 0.914 (0.876-0.939); P=0.0919; Holm P=0.9909,v3work/out/sensitivity_all_with_holm.tsv
+"Specification: 35.1%, back-loaded (Weibull k=2)",HR 0.901 (0.858-0.929); P=0.0601; Holm P=0.9909,v3work/out/sensitivity_all_with_holm.tsv
+Specification: Exposure-derived (3.5 vs 4.0 y mean exposure; f=0.77),HR 0.912 (0.874-0.937); P=0.0867; Holm P=0.9909,v3work/out/sensitivity_all_with_holm.tsv
+Specification: Worst case: all 35.1% stop at day 1,HR 0.926 (0.892-0.947); P=0.1315; Holm P=0.9909,v3work/out/sensitivity_all_with_holm.tsv
+Specification: Weighted median,HR 0.899 (0.858-0.925); P=0.0544; Holm P=0.9909,v3work/out/sensitivity_all_with_holm.tsv
+Specification: MR-Egger,HR 0.906 (0.863-0.935); P=0.0716; Holm P=0.9909,v3work/out/sensitivity_all_with_holm.tsv
+"Specification: LD-corrected IVW (top 40, r2<0.2)",HR 0.914 (0.867-0.947); P=0.0973; Holm P=0.9909,v3work/out/sensitivity_all_with_holm.tsv
+"Specification: IVW, r2<0.1 (280 variants)",HR 0.898 (0.858-0.924); P=0.0522; Holm P=0.9909,v3work/out/sensitivity_all_with_holm.tsv
+"Specification: IVW, Q-outliers removed",HR 0.900 (0.858-0.926); P=0.0553; Holm P=0.9909,v3work/out/sensitivity_all_with_holm.tsv
+"Specification: IVW, Cook's-distance outliers removed",HR 0.896 (0.844-0.933); P=0.0558; Holm P=0.9909,v3work/out/sensitivity_all_with_holm.tsv
+Specification: MI component from FinnGen MI (strict),HR 0.893 (0.849-0.920); P=0.0429; Holm P=0.9034,v3work/out/sensitivity_all_with_holm.tsv
+Specification: Aragam 2022 CAD for coronary components (UK Biobank overlap),HR 0.855 (0.800-0.890); P=0.0097; Holm P=0.2522,v3work/out/sensitivity_all_with_holm.tsv
+Specification: Burgess 2018 published coronary estimate,HR 0.885 (0.838-0.915); P=0.0329; Holm P=0.7890,v3work/out/sensitivity_all_with_holm.tsv
+"Specification: Multivariable MR, Lp(a) adjusted for apoB",HR 0.916 (0.870-0.948); P=0.1038; Holm P=0.9909,v3work/out/sensitivity_all_with_holm.tsv
+"Specification: Multivariable MR, Lp(a) adjusted for LDL-C",HR 0.917 (0.872-0.949); P=0.1079; Holm P=0.9909,v3work/out/sensitivity_all_with_holm.tsv
+Specification: CV-death coronary share 0%,HR 0.917 (0.880-0.941); P=0.1002; Holm P=0.9909,v3work/out/sensitivity_all_with_holm.tsv
+Specification: CV-death coronary share 100%,HR 0.890 (0.842-0.921); P=0.0411; Holm P=0.9034,v3work/out/sensitivity_all_with_holm.tsv
+Specification: Equal component weights,HR 0.909 (0.869-0.935); P=0.0771; Holm P=0.9909,v3work/out/sensitivity_all_with_holm.tsv
+Specification: Coronary-only MR applied to all MACE,HR 0.876 (0.821-0.912); P=0.0250; Holm P=0.6245,v3work/out/sensitivity_all_with_holm.tsv
+"MR FinnGen_I9_CHD, IVW (MRE), OR per 50 nmol/L",1.119 (1.092-1.147),analysis/locked/mr_results_locked.tsv
+"MR FinnGen_I9_CHD, Weighted median, OR per 50 nmol/L",1.127 (1.107-1.147),analysis/locked/mr_results_locked.tsv
+"MR FinnGen_I9_CHD, MR-Egger, OR per 50 nmol/L",1.117 (1.086-1.148); Egger intercept P=0.741,analysis/locked/mr_results_locked.tsv
+"MR FinnGen_I9_STR, IVW (MRE), OR per 50 nmol/L",1.044 (1.027-1.061),analysis/locked/mr_results_locked.tsv
+"MR FinnGen_I9_STR, Weighted median, OR per 50 nmol/L",1.040 (1.019-1.061),analysis/locked/mr_results_locked.tsv
+"MR FinnGen_I9_STR, MR-Egger, OR per 50 nmol/L",1.039 (1.020-1.057); Egger intercept P=0.243,analysis/locked/mr_results_locked.tsv
+"MR FinnGen_I9_MI_STRICT, IVW (MRE), OR per 50 nmol/L",1.148 (1.116-1.181),analysis/locked/mr_results_locked.tsv
+"MR FinnGen_I9_MI_STRICT, Weighted median, OR per 50 nmol/L",1.159 (1.132-1.186),analysis/locked/mr_results_locked.tsv
+"MR FinnGen_I9_MI_STRICT, MR-Egger, OR per 50 nmol/L",1.148 (1.112-1.185); Egger intercept P=0.976,analysis/locked/mr_results_locked.tsv
+"MR Aragam2022_CAD, IVW (MRE), OR per 50 nmol/L",1.197 (1.176-1.219),analysis/locked/mr_results_locked.tsv
+"MR Aragam2022_CAD, Weighted median, OR per 50 nmol/L",1.185 (1.172-1.198),analysis/locked/mr_results_locked.tsv
+"MR Aragam2022_CAD, MR-Egger, OR per 50 nmol/L",1.197 (1.172-1.221); Egger intercept P=0.926,analysis/locked/mr_results_locked.tsv
+Instrument diagnostics FinnGen_I9_CHD,k=68; mean F=3592.5; min F=30.2; I2=0.702,analysis/locked/mr_diagnostics.tsv
+Instrument diagnostics FinnGen_I9_STR,k=68; mean F=3592.5; min F=30.2; I2=0.000,analysis/locked/mr_diagnostics.tsv
+Instrument diagnostics FinnGen_I9_MI_STRICT,k=68; mean F=3592.5; min F=30.2; I2=0.621,analysis/locked/mr_diagnostics.tsv
+Instrument diagnostics Aragam2022_CAD,k=67; mean F=3643.8; min F=30.3; I2=0.733,analysis/locked/mr_diagnostics.tsv
+>=90 mg/dL estimated time-averaged Lp(a) difference,154.71 nmol/L (baseline-ratio only 156.93),v3work/out/v3_new_results.json
+>=90 mg/dL primary prediction,0.897 (0.852-0.926); P=0.1427; power=0.334,v3work/out/v3_new_results.json
+>=90 mg/dL primary_baseline_ratio_only prediction,0.895 (0.850-0.925); P=0.1375; power=0.342,v3work/out/v3_new_results.json
+>=90 mg/dL lifelong prediction,0.767 (0.726-0.809); P=0.0005; power=0.962,v3work/out/v3_new_results.json
+>=90 mg/dL fraction at observed lower CI / design fraction,0.524 / 0.816,v3work/out/v3_new_results.json
+"Ischemic stroke MR: GIGASTROKE 2022 ischemic stroke, European (GCST90104540)",k=59; OR per 50 nmol/L 1.031 (1.017-1.045),v3work/out/v3_new_results.json
+"Ischemic stroke MR: MEGASTROKE 2018 ischemic stroke, European (GCST006908)",k=61; OR per 50 nmol/L 1.032 (1.012-1.053),v3work/out/v3_new_results.json
+Ischemic stroke sensitivity: ischemic_primary,0.906 (0.865-0.933); P=0.07080,v3work/out/v3_new_results.json
+Ischemic stroke sensitivity: ischemic_lifelong,0.786 (0.748-0.826); P=0.00011,v3work/out/v3_new_results.json
+Ischemic stroke sensitivity: megastroke_primary,0.906 (0.864-0.933); P=0.06996,v3work/out/v3_new_results.json
+Ischemic stroke sensitivity: megastroke_lifelong,0.785 (0.747-0.826); P=0.00011,v3work/out/v3_new_results.json
+Ischemic stroke sensitivity: stroke_component_prediction_ischemic,0.965 (0.943-0.981); P=0.47495,v3work/out/v3_new_results.json
+Assay-range sensitivity ceiling_irnt_exposure_rescaled_to_nmol: primary,0.902 (0.859-0.929); P=0.0603,v3work/locked/v3_more_results.json
+Assay-range sensitivity ceiling_irnt_exposure_rescaled_to_nmol: lifelong,0.777 (0.739-0.816); P=0.000052,v3work/locked/v3_more_results.json
+Assay-range sensitivity ceiling_raw_variants_abs_bx_below_20: primary,0.905 (0.854-0.943); P=0.0769,v3work/locked/v3_more_results.json
+Assay-range sensitivity ceiling_raw_variants_abs_bx_below_20: lifelong,0.785 (0.718-0.857); P=0.000658,v3work/locked/v3_more_results.json
+Assay-range sensitivity ceiling_raw_variants_abs_bx_below_10: primary,0.890 (0.828-0.937); P=0.0521,v3work/locked/v3_more_results.json
+Assay-range sensitivity ceiling_raw_variants_abs_bx_below_10: lifelong,0.753 (0.672-0.844); P=0.000387,v3work/locked/v3_more_results.json
+Assay-range sensitivity ceiling_wald_rs10455872: primary,0.899 (0.857-0.925); P=0.0533,v3work/locked/v3_more_results.json
+Assay-range sensitivity ceiling_wald_rs10455872: lifelong,0.771 (0.742-0.800); P=0.000018,v3work/locked/v3_more_results.json
+Assay-range sensitivity ceiling_atten_factor_0.9: primary,0.913 (0.874-0.938); P=0.0876,v3work/locked/v3_more_results.json
+Assay-range sensitivity ceiling_atten_factor_0.9: lifelong,0.800 (0.765-0.837); P=0.000267,v3work/locked/v3_more_results.json
+Assay-range sensitivity ceiling_atten_factor_0.8: primary,0.922 (0.887-0.944); P=0.1177,v3work/locked/v3_more_results.json
+Assay-range sensitivity ceiling_atten_factor_0.8: lifelong,0.820 (0.788-0.854); P=0.000920,v3work/locked/v3_more_results.json
+Assay-range sensitivity ceiling_atten_factor_0.7: primary,0.931 (0.901-0.951); P=0.1562,v3work/locked/v3_more_results.json
+Assay-range sensitivity ceiling_atten_factor_0.7: lifelong,0.841 (0.812-0.871); P=0.002971,v3work/locked/v3_more_results.json
+"Unscaled MACE, MI-specific estimate on MI",0.758,v3work/locked/v3_more_results.json
+Component weight: MI,0.3943,v3work/locked/v3_more_results.json
+Component weight: Stroke,0.2002,v3work/locked/v3_more_results.json
+Component weight: Urgent coronary revascularization,0.1829,v3work/locked/v3_more_results.json
+Component weight: CV death,0.2226,v3work/locked/v3_more_results.json
+"Own LDL->CHD LD clumping r2<0.001, 10 Mb, CTT 2010 major coronary events, RR 0.76 (0.73-0.78) per mmol/L",k=163; OR 1.627 (1.454-1.822); Egger intercept -0.0080 (P=0.0037); rho 0.563 (0.441-0.750),v3work/locked/ldl_rho_own.tsv
+"Own LDL->CHD LD clumping r2<0.001, 10 Mb, CTT 2010 major vascular events, RR 0.78 (0.76-0.80) per mmol/L",k=163; OR 1.627 (1.454-1.822); Egger intercept -0.0080 (P=0.0037); rho 0.511 (0.403-0.674),v3work/locked/ldl_rho_own.tsv
+"Own LDL->CHD LD clumping r2<0.001, 10 Mb, APOE region excluded, CTT 2010 major coronary events, RR 0.76 (0.73-0.78) per mmol/L",k=156; OR 1.640 (1.429-1.883); Egger intercept -0.0110 (P=0.0007); rho 0.554 (0.419-0.782),v3work/locked/ldl_rho_own.tsv
+"Own LDL->CHD LD clumping r2<0.001, 10 Mb, APOE region excluded, CTT 2010 major vascular events, RR 0.78 (0.76-0.80) per mmol/L",k=156; OR 1.640 (1.429-1.883); Egger intercept -0.0110 (P=0.0007); rho 0.502 (0.383-0.707),v3work/locked/ldl_rho_own.tsv
+"Own LDL->CHD LD clumping r2<0.01, 10 Mb, CTT 2010 major coronary events, RR 0.76 (0.73-0.78) per mmol/L",k=263; OR 1.544 (1.415-1.683); Egger intercept -0.0076 (P=0.0002); rho 0.632 (0.506-0.812),v3work/locked/ldl_rho_own.tsv
+"Own LDL->CHD LD clumping r2<0.01, 10 Mb, CTT 2010 major vascular events, RR 0.78 (0.76-0.80) per mmol/L",k=263; OR 1.544 (1.415-1.683); Egger intercept -0.0076 (P=0.0002); rho 0.572 (0.463-0.730),v3work/locked/ldl_rho_own.tsv
+"Own LDL->CHD Distance pruning 1000 kb (no LD reference), CTT 2010 major coronary events, RR 0.76 (0.73-0.78) per mmol/L",k=162; OR 1.579 (1.401-1.780); Egger intercept -0.0098 (P=0.0003); rho 0.601 (0.460-0.830),v3work/locked/ldl_rho_own.tsv
+"Own LDL->CHD Distance pruning 1000 kb (no LD reference), CTT 2010 major vascular events, RR 0.78 (0.76-0.80) per mmol/L",k=162; OR 1.579 (1.401-1.780); Egger intercept -0.0098 (P=0.0003); rho 0.544 (0.421-0.747),v3work/locked/ldl_rho_own.tsv
+"Prediction with own rho: LD clumping r2<0.001, 10 Mb, CTT 2010 major coronary events, RR 0.76 (0.73-0.78) per mmol/L",rho 0.564; HR 0.870 (0.822-0.904); P=0.0177,v3work/locked/ldl_rho_own_predictions.tsv
+"Prediction with own rho: LD clumping r2<0.001, 10 Mb, CTT 2010 major vascular events, RR 0.78 (0.76-0.80) per mmol/L",rho 0.511; HR 0.881 (0.838-0.913); P=0.0273,v3work/locked/ldl_rho_own_predictions.tsv
+"Prediction with own rho: LD clumping r2<0.001, 10 Mb, APOE region excluded, CTT 2010 major coronary events, RR 0.76 (0.73-0.78) per mmol/L",rho 0.554; HR 0.872 (0.817-0.909); P=0.0214,v3work/locked/ldl_rho_own_predictions.tsv
+"Prediction with own rho: LD clumping r2<0.001, 10 Mb, APOE region excluded, CTT 2010 major vascular events, RR 0.78 (0.76-0.80) per mmol/L",rho 0.502; HR 0.883 (0.833-0.916); P=0.0318,v3work/locked/ldl_rho_own_predictions.tsv
+"Prediction with own rho: LD clumping r2<0.01, 10 Mb, CTT 2010 major coronary events, RR 0.76 (0.73-0.78) per mmol/L",rho 0.632; HR 0.855 (0.808-0.892); P=0.0090,v3work/locked/ldl_rho_own_predictions.tsv
+"Prediction with own rho: LD clumping r2<0.01, 10 Mb, CTT 2010 major vascular events, RR 0.78 (0.76-0.80) per mmol/L",rho 0.572; HR 0.868 (0.825-0.901); P=0.0151,v3work/locked/ldl_rho_own_predictions.tsv
+"Prediction with own rho: Distance pruning 1000 kb (no LD reference), CTT 2010 major coronary events, RR 0.76 (0.73-0.78) per mmol/L",rho 0.601; HR 0.862 (0.806-0.900); P=0.0141,v3work/locked/ldl_rho_own_predictions.tsv
+"Prediction with own rho: Distance pruning 1000 kb (no LD reference), CTT 2010 major vascular events, RR 0.78 (0.76-0.80) per mmol/L",rho 0.544; HR 0.874 (0.823-0.909); P=0.0220,v3work/locked/ldl_rho_own_predictions.tsv
+Scenario projection OCEAN(a)-Outcomes (olpasiran): LDL rule (rho=0.41),0.796 (0.712-0.853); power 0.853,analysis/locked/forecasts.tsv
+Scenario projection OCEAN(a)-Outcomes (olpasiran): Half of LDL rule (rho=0.20),0.892 (0.844-0.924); power 0.325,analysis/locked/forecasts.tsv
+Scenario projection OCEAN(a)-Outcomes (olpasiran): No short-term effect (rho=0),1.000 (1.000-1.000); power 0.025,analysis/locked/forecasts.tsv
+Scenario projection OCEAN(a)-Outcomes (olpasiran): Cumulative exposure,0.982 (0.978-0.986); power 0.042,analysis/locked/forecasts.tsv
+Scenario projection OCEAN(a)-Outcomes (olpasiran): Lifelong (no scaling),0.573 (0.507-0.647); power 1.000,analysis/locked/forecasts.tsv
+Scenario projection ACCLAIM-Lp(a) (lepodisiran): LDL rule (rho=0.41),0.862 (0.803-0.900); power 0.677,analysis/locked/forecasts.tsv
+Scenario projection ACCLAIM-Lp(a) (lepodisiran): Half of LDL rule (rho=0.20),0.928 (0.896-0.949); power 0.227,analysis/locked/forecasts.tsv
+Scenario projection ACCLAIM-Lp(a) (lepodisiran): No short-term effect (rho=0),1.000 (1.000-1.000); power 0.025,analysis/locked/forecasts.tsv
+Scenario projection ACCLAIM-Lp(a) (lepodisiran): Cumulative exposure,0.990 (0.988-0.992); power 0.036,analysis/locked/forecasts.tsv
+Scenario projection ACCLAIM-Lp(a) (lepodisiran): Lifelong (no scaling),0.695 (0.646-0.748); power 1.000,analysis/locked/forecasts.tsv
+Power-calculation assumption (NEJM Statistical Analysis),"HR 0.90 first 12 months, 0.764 thereafter; overall 0.805; 993 events, 88% power, one-sided alpha 0.0245",refs/nejm_main.txt
+NEJM Evidence on-treatment HR,380 (9.1%) vs 434 (10.4%); 0.98 (0.85-1.12),refs/nejmevid_main.txt
+NEJM Evidence total primary events rate ratio,644 vs 646; 1.00 (0.87-1.14),refs/nejmevid_main.txt
+Component event total vs primary first events,1159 vs 1014; excess 145,v3work/out/v4_mr_endpoint.json
+Endpoint weights: Reported component counts (primary),weights 0.3943/0.1829/0.2002/0.2226; HR 0.903 (0.861-0.931); P=0.0646; upper fraction 0.422; design fraction 0.876,v3work/out/v4_endpoint_weight_bounds.tsv
+Endpoint weights: First-event bound: excess removed from cardiovascular death,weights 0.4507/0.2091/0.2288/0.1114; HR 0.899 (0.855-0.928); P=0.0554; upper fraction 0.402; design fraction 0.835,v3work/out/v4_endpoint_weight_bounds.tsv
+Endpoint weights: First-event bound: excess removed from myocardial infarction (smallest predicted effect),weights 0.3077/0.2091/0.2288/0.2544; HR 0.908 (0.867-0.934); P=0.0739; upper fraction 0.441; design fraction 0.916,v3work/out/v4_endpoint_weight_bounds.tsv
+Endpoint weights: First-event bound: excess removed from stroke (largest predicted effect),weights 0.4507/0.2091/0.0858/0.2544; HR 0.897 (0.851-0.927); P=0.0520; upper fraction 0.394; design fraction 0.817,v3work/out/v4_endpoint_weight_bounds.tsv
+MR-PRESSO FinnGen_I9_CHD,"global P=0.00010; outliers 4 (rs112533621, rs9295127, rs138799654, rs1835346); corrected OR 1.125 (1.103-1.147); distortion P=0.645",v3work/out/v4_mr_endpoint.json
+MR-PRESSO FinnGen_I9_STR,global P=0.60214; outliers 0,v3work/out/v4_mr_endpoint.json
+MR-PRESSO FinnGen_I9_MI_STRICT,"global P=0.00010; outliers 2 (rs9295127, rs138799654); corrected OR 1.162 (1.132-1.193); distortion P=0.560",v3work/out/v4_mr_endpoint.json
+LD-aware IVW (68x68 LD) FinnGen_I9_CHD,OR 1.129 (1.100-1.159); max r2 0.040,v3work/out/v4_mr_endpoint.json
+LD-aware IVW (68x68 LD) FinnGen_I9_STR,OR 1.046 (1.029-1.064); max r2 0.040,v3work/out/v4_mr_endpoint.json
+LD-aware IVW (68x68 LD) FinnGen_I9_MI_STRICT,OR 1.159 (1.124-1.196); max r2 0.040,v3work/out/v4_mr_endpoint.json
+Prediction with ld_aware estimates,HR 0.896 (0.851-0.926); P=0.0507; upper fraction 0.392; design fraction 0.814,v3work/out/v4_mr_endpoint.json
+Prediction with presso estimates,HR 0.900 (0.858-0.926); P=0.0553; upper fraction 0.402; design fraction 0.841,v3work/out/v4_mr_endpoint.json
+Leave-one-out point prediction range,0.888-0.910 (all 0.903); fraction at lower CI 0.363-0.458,v3work/out/v4_mr_endpoint.json
+"Instrument flow (identical for CHD, STR, MI)",exposure_rows_extracted 22331; exposure_n 273896; P<5e-8 8414; MAF>=0.01 6445; INFO>=0.8 6445; LPA_region 6427; matched_by_rsID 5595; palindromic_removed 795; after_allele_alignment 4739; allele_mismatch_removed 61; in_LD_reference 4560; clumped_r2<0.01_2Mb 68,v3work/out/v4_instrument_flow.json

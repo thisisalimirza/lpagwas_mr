@@ -1,0 +1,45 @@
+{
+ "lifelong_pred_HR": 0.7806101620156645,
+ "lifelong_lo": 0.7425984046878668,
+ "lifelong_hi": 0.820329886830646,
+ "ldl_rule_fraction": 0.41035053538210464,
+ "max_fraction_MACE": 0.4253906988592832,
+ "max_fraction_coronary": 0.5015825860610881,
+ "rho_hat": -0.07949871093482205,
+ "rho_lo": -0.5899046815267596,
+ "rho_hi": 0.42213142453579994,
+ "P_rho_ge_ldl": 0.0275,
+ "delta_needed_HR080_full_adherence": 307.61828939843144,
+ "weights": {
+  "MI": 0.3943054357204487,
+  "Stroke": 0.2001725625539258,
+  "Urgent coronary revascularization": 0.182916307161346,
+  "CV death": 0.22260569456427956
+ },
+ "component_events": {
+  "MI": 457.0,
+  "Stroke": 232.0,
+  "Urgent coronary revascularization": 212.0,
+  "CV death": 258.0
+ },
+ "f_exposure": 0.7701375245579568,
+ "k_timelost": 0.6548788474132287,
+ "expo": {
+  "Primary: time-averaged ITT difference (144.1 nmol/L)": 144.1,
+  "Geometric time-averaged post-baseline difference (164.2 nmol/L)": 164.2,
+  "On treatment, no discontinuation (169.0 x 1.00)": 169.0,
+  "AE-driven stops only, 20.6%, even timing": 151.593,
+  "Any-reason stops 35.1%, even timing": 139.3405,
+  "35.1%, constant hazard": 137.21004910645667,
+  "35.1%, front-loaded (Weibull k=0.5)": 127.35420960403825,
+  "35.1%, back-loaded (Weibull k=2)": 147.50486312145046,
+  "Exposure-derived (3.5 vs 4.0 y mean exposure; f=0.77)": 130.1532416502947,
+  "Worst case: all 35.1% stop at day 1": 109.681
+ },
+ "trial_SE": 0.06253123929412881,
+ "mde80": 0.8393835966550738,
+ "forecast_events": {
+  "OCEAN": 694.4013605916034,
+  "ACCLAIM": 1054.6564094672087
+ }
+}

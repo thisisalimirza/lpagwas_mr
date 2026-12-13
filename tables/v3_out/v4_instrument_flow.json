@@ -1,0 +1,44 @@
+{
+ "FinnGen_I9_CHD": {
+  "exposure_rows_extracted": 22331,
+  "exposure_n": 273896,
+  "P<5e-8": 8414,
+  "MAF>=0.01": 6445,
+  "INFO>=0.8": 6445,
+  "LPA_region": 6427,
+  "matched_by_rsID": 5595,
+  "palindromic_removed": 795,
+  "after_allele_alignment": 4739,
+  "allele_mismatch_removed": 61,
+  "in_LD_reference": 4560,
+  "clumped_r2<0.01_2Mb": 68
+ },
+ "FinnGen_I9_STR": {
+  "exposure_rows_extracted": 22331,
+  "exposure_n": 273896,
+  "P<5e-8": 8414,
+  "MAF>=0.01": 6445,
+  "INFO>=0.8": 6445,
+  "LPA_region": 6427,
+  "matched_by_rsID": 5595,
+  "palindromic_removed": 795,
+  "after_allele_alignment": 4739,
+  "allele_mismatch_removed": 61,
+  "in_LD_reference": 4560,
+  "clumped_r2<0.01_2Mb": 68
+ },
+ "FinnGen_I9_MI_STRICT": {
+  "exposure_rows_extracted": 22331,
+  "exposure_n": 273896,
+  "P<5e-8": 8414,
+  "MAF>=0.01": 6445,
+  "INFO>=0.8": 6445,
+  "LPA_region": 6427,
+  "matched_by_rsID": 5595,
+  "palindromic_removed": 795,
+  "after_allele_alignment": 4739,
+  "allele_mismatch_removed": 61,
+  "in_LD_reference": 4560,
+  "clumped_r2<0.01_2Mb": 68
+ }
+}

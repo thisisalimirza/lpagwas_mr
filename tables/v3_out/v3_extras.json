@@ -1,0 +1,79 @@
+{
+ "design_fraction_primary": 0.8757813375407418,
+ "design_tests": [
+  {
+   "population": "Full population, 4-point MACE",
+   "observed_HR": 1.02,
+   "lo": 0.9,
+   "hi": 1.15,
+   "design_HR": 0.805,
+   "p_vs_design": 0.00015336410008821234,
+   "lower_CI_above_design": true
+  },
+  {
+   "population": "Lp(a) >=90 mg/dL subpopulation, 4-point MACE",
+   "observed_HR": 1.0,
+   "lo": 0.87,
+   "hi": 1.15,
+   "design_HR": 0.805,
+   "p_vs_design": 0.00230827015942337,
+   "lower_CI_above_design": true
+  },
+  {
+   "population": "Coronary composite",
+   "observed_HR": 0.97,
+   "lo": 0.85,
+   "hi": 1.12,
+   "design_HR": 0.805,
+   "p_vs_design": 0.008057585205962895,
+   "lower_CI_above_design": true
+  },
+  {
+   "population": "On-treatment MACE",
+   "observed_HR": 0.98,
+   "lo": 0.85,
+   "hi": 1.12,
+   "design_HR": 0.805,
+   "p_vs_design": 0.0051835575608323034,
+   "lower_CI_above_design": true
+  }
+ ],
+ "p_primary_simulation": 0.05773,
+ "p_lifelong_simulation": 8e-05,
+ "n_sensitivity": 28,
+ "n_sens_unadj_lt05": 9,
+ "n_sens_holm_lt05": 2,
+ "sens_holm_lt05": [
+  "Lifelong (no scaling)",
+  "Protocol 4.1 rule of thumb (20% per 75 mg/dL, linear)"
+ ],
+ "sens_pred_range": [
+  0.7806101620156645,
+  0.9903461240149615
+ ],
+ "scaled_sens_pred_range": [
+  0.8209837351235282,
+  0.9256359788940888
+ ],
+ "n_fraction_specs": 28,
+ "fraction_bound_range": [
+  0.2759492751197241,
+  0.5588342628550549
+ ],
+ "fraction_est_hi_range": [
+  0.27088315631291454,
+  0.5537124667087348
+ ],
+ "design_fraction_range": [
+  0.5681159129849559,
+  1.1505108586041057
+ ],
+ "all_bound_below_design_fraction": true,
+ "attenuation_factor_lifelong_P05": 0.42223989039780474,
+ "p_life_at_threshold": [
+  0.050238449328347305,
+  0.04984036275724538
+ ],
+ "attenuation_factor_bound_equals_design_fraction": 0.05000000000086402,
+ "new_specs_bound_below_design": true
+}

@@ -1,0 +1,104 @@
+                                    group                                                      scenario         compare_to  pred_HR    lo    hi  power  p_consistency
+                                  Primary  4-point MACE; FinnGen CHD+stroke IVW; LDL rule; 144.1 nmol/L               MACE    0.903 0.861 0.931  0.370          0.064
+                       Secondary endpoint   Coronary composite; FinnGen CHD IVW; LDL rule; 144.1 nmol/L Coronary composite    0.876 0.821 0.912  0.565          0.174
+                       Secondary endpoint            Stroke; FinnGen stroke IVW; LDL rule; 144.1 nmol/L             Stroke    0.951 0.923 0.971  0.124          0.409
+                       Secondary endpoint Myocardial infarction; FinnGen MI IVW; LDL rule; 144.1 nmol/L                 MI    0.849 0.786 0.892  0.743          0.119
+                       Secondary endpoint           On-treatment MACE; 169.0 nmol/L, no discontinuation  On-treatment MACE    0.887 0.839 0.919  0.480          0.181
+               Sensitivity: scaling model                                         Lifelong (no scaling)               MACE    0.780 0.742 0.820  0.978          0.000
+               Sensitivity: scaling model                                  LDL rule, Ference 2012 x CTT               MACE    0.925 0.908 0.941  0.239          0.121
+               Sensitivity: scaling model                                           Cumulative exposure               MACE    0.990 0.988 0.992  0.036          0.637
+Sensitivity: discontinuation and exposure               On treatment, no discontinuation (169.0 x 1.00)               MACE    0.887 0.839 0.919  0.480          0.037
+Sensitivity: discontinuation and exposure                      AE-driven stops only, 20.6%, even timing               MACE    0.898 0.854 0.927  0.402          0.054
+Sensitivity: discontinuation and exposure                           Any-reason stops 35.1%, even timing               MACE    0.906 0.865 0.933  0.350          0.071
+Sensitivity: discontinuation and exposure                                        35.1%, constant hazard               MACE    0.908 0.867 0.934  0.341          0.074
+Sensitivity: discontinuation and exposure                           35.1%, front-loaded (Weibull k=0.5)               MACE    0.914 0.876 0.939  0.301          0.091
+Sensitivity: discontinuation and exposure                              35.1%, back-loaded (Weibull k=2)               MACE    0.901 0.858 0.929  0.385          0.059
+Sensitivity: discontinuation and exposure         Exposure-derived (3.5 vs 4.0 y mean exposure; f=0.77)               MACE    0.912 0.873 0.937  0.312          0.086
+Sensitivity: discontinuation and exposure                           Worst case: all 35.1% stop at day 1               MACE    0.925 0.892 0.947  0.236          0.131
+                   Sensitivity: MR method                                               Weighted median               MACE    0.899 0.858 0.925  0.399          0.054
+                   Sensitivity: MR method                                                      MR-Egger               MACE    0.906 0.863 0.934  0.353          0.071
+                   Sensitivity: MR method                             LD-corrected IVW (top 40, r2<0.2)               MACE    0.913 0.867 0.946  0.305          0.096
+                   Sensitivity: MR method                                    IVW, r2<0.1 (280 variants)               MACE    0.898 0.857 0.923  0.405          0.052
+                   Sensitivity: MR method                                       IVW, Q-outliers removed               MACE    0.899 0.858 0.926  0.396          0.055
+                   Sensitivity: MR method                         IVW, Cook's-distance outliers removed               MACE    0.896 0.844 0.933  0.417          0.055
+              Sensitivity: genetic source                         MI component from FinnGen MI (strict)               MACE    0.892 0.848 0.920  0.445          0.042
+              Sensitivity: genetic source  Aragam 2022 CAD for coronary components (UK Biobank overlap)               MACE    0.855 0.799 0.889  0.710          0.009
+              Sensitivity: genetic source                      Burgess 2018 published coronary estimate               MACE    0.883 0.835 0.913  0.514          0.030
+                   Sensitivity: MR method                     Multivariable MR, Lp(a) adjusted for apoB               MACE    0.916 0.870 0.948  0.291          0.103
+                   Sensitivity: MR method                    Multivariable MR, Lp(a) adjusted for LDL-C               MACE    0.917 0.871 0.949  0.285          0.107
+          Sensitivity: endpoint weighting                                    CV-death coronary share 0%               MACE    0.916 0.879 0.940  0.286          0.099
+          Sensitivity: endpoint weighting                                  CV-death coronary share 100%               MACE    0.890 0.842 0.921  0.461          0.041
+          Sensitivity: endpoint weighting                                       Equal component weights               MACE    0.909 0.869 0.935  0.333          0.077
+          Sensitivity: endpoint weighting          Coronary-only MR applied to all MACE (v1.0 approach)               MACE    0.876 0.821 0.912  0.565          0.025
+{
+ "lifelong_pred_HR": 0.7801654013185017,
+ "lifelong_lo": 0.74219622086414,
+ "lifelong_hi": 0.8198217689615759,
+ "ldl_rule_fraction": 0.4102435080478325,
+ "max_fraction_MACE": 0.42441410079345554,
+ "max_fraction_coronary": 0.5020317757965049,
+ "rho_hat": -0.07939993853282618,
+ "rho_lo": -0.5859745213814321,
+ "rho_hi": 0.4206958557840589,
+ "P_rho_ge_ldl": 0.02745,
+ "delta_needed_HR080_full_adherence": 315.55863914694714,
+ "weights": {
+  "MI": 0.39555626408458633,
+  "Stroke": 0.19890730441353233,
+  "Urgent coronary revascularization": 0.18610055780784018,
+  "CV death": 0.21943587369404122
+ },
+ "component_events_est": {
+  "MI": 463.9935891391863,
+  "Stroke": 233.32133114974457,
+  "Urgent coronary revascularization": 218.29882016379673,
+  "CV death": 257.40165904544665
+ },
+ "f_exposure": 0.7701375245579568,
+ "k_timelost": 0.6548788474132287,
+ "expo": {
+  "Primary: time-averaged ITT difference (144.1 nmol/L)": 144.1,
+  "On treatment, no discontinuation (169.0 x 1.00)": 169.0,
+  "AE-driven stops only, 20.6%, even timing": 151.593,
+  "Any-reason stops 35.1%, even timing": 139.3405,
+  "35.1%, constant hazard": 137.21004910645667,
+  "35.1%, front-loaded (Weibull k=0.5)": 127.35420960403825,
+  "35.1%, back-loaded (Weibull k=2)": 147.50486312145046,
+  "Exposure-derived (3.5 vs 4.0 y mean exposure; f=0.77)": 130.1532416502947,
+  "Worst case: all 35.1% stop at day 1": 109.681
+ },
+ "trial_SE": 0.06253123929412881,
+ "mde80": 0.8393835966550738,
+ "forecast_events": {
+  "OCEAN": 694.4013605916034,
+  "ACCLAIM": 1054.6564094672087
+ }
+}
+                        trial                       model  delta_nmol   events  pred_HR    lo    hi  power  P_true_HR_lt_090
+OCEAN(a)-Outcomes (olpasiran)     LDL rule (design-style)     247.950  694.401    0.796 0.713 0.853  0.853             1.000
+OCEAN(a)-Outcomes (olpasiran) HORIZON-calibrated (rho>=0)     247.950  694.401    1.000 0.794 1.000  0.025             0.144
+OCEAN(a)-Outcomes (olpasiran)         Cumulative exposure     247.950  694.401    0.982 0.978 0.986  0.042             0.000
+OCEAN(a)-Outcomes (olpasiran)        Lifelong upper bound     247.950  694.401    0.573 0.507 0.647  1.000             1.000
+  ACCLAIM-Lp(a) (lepodisiran)     LDL rule (design-style)     211.500 1054.656    0.861 0.802 0.900  0.679             0.975
+  ACCLAIM-Lp(a) (lepodisiran) HORIZON-calibrated (rho>=0)     211.500 1054.656    1.000 0.860 1.000  0.025             0.071
+  ACCLAIM-Lp(a) (lepodisiran)         Cumulative exposure     211.500 1054.656    0.990 0.988 0.992  0.036             0.000
+  ACCLAIM-Lp(a) (lepodisiran)        Lifelong upper bound     211.500 1054.656    0.695 0.646 0.747  1.000             1.000
+            trial  baseline  events  pred_HR  power
+OCEAN(a)-Outcomes       250     521    0.821  0.613
+OCEAN(a)-Outcomes       250     694    0.821  0.737
+OCEAN(a)-Outcomes       250     868    0.821  0.827
+OCEAN(a)-Outcomes       290     521    0.796  0.741
+OCEAN(a)-Outcomes       290     694    0.796  0.853
+OCEAN(a)-Outcomes       290     868    0.796  0.920
+OCEAN(a)-Outcomes       330     521    0.771  0.843
+OCEAN(a)-Outcomes       330     694    0.771  0.929
+OCEAN(a)-Outcomes       330     868    0.771  0.969
+    ACCLAIM-Lp(a)       210     791    0.882  0.423
+    ACCLAIM-Lp(a)       210    1055    0.882  0.531
+    ACCLAIM-Lp(a)       210    1318    0.882  0.625
+    ACCLAIM-Lp(a)       250     791    0.861  0.556
+    ACCLAIM-Lp(a)       250    1055    0.861  0.679
+    ACCLAIM-Lp(a)       250    1318    0.861  0.774
+    ACCLAIM-Lp(a)       290     791    0.841  0.683
+    ACCLAIM-Lp(a)       290    1055    0.841  0.804
+    ACCLAIM-Lp(a)       290    1318    0.841  0.882

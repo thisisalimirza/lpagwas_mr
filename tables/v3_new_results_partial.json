@@ -1,0 +1,105 @@
+{
+ "subpop90": {
+  "median_baseline_full": 235.89999999999998,
+  "median_baseline_90": 256.9,
+  "baseline_ratio": 1.089020771513353,
+  "pct_ratio": 0.9858429858429857,
+  "delta90": 154.7062627697642,
+  "delta90_baseline_only": 156.92789317507416,
+  "n_pelacarsen": 3266,
+  "n_placebo": 3274,
+  "events": [
+   402,
+   403
+  ],
+  "observed": [
+   1.0,
+   0.87,
+   1.15
+  ],
+  "observed_P": 0.99,
+  "primary": {
+   "pred_HR": 0.8967216437897846,
+   "lo": 0.8516063492903111,
+   "hi": 0.926090116317667,
+   "p_vs_observed": 0.1426552685943254,
+   "power": 0.3341345445985785
+  },
+  "lifelong": {
+   "pred_HR": 0.7665090422985272,
+   "lo": 0.7264610302625896,
+   "hi": 0.8085184827558054,
+   "p_vs_observed": 0.00048569129478014995,
+   "power": 0.9621124872709825
+  },
+  "fraction": {
+   "lifelong_HR": 0.7665090422985272,
+   "fraction_at_obs_lower_CI": 0.5237211998234669,
+   "fraction_est": 5.0981067314185725e-05,
+   "fraction_est_lo": -0.5346003032707516,
+   "fraction_est_hi": 0.534709631368521,
+   "design_fraction": 0.8157421443710733
+  },
+  "primary_baseline_ratio_only": {
+   "pred_HR": 0.8953307636512532,
+   "lo": 0.8496598471023906,
+   "hi": 0.9250437158854432,
+   "p_vs_observed": 0.13752925616198183,
+   "power": 0.34210796197956417
+  },
+  "design_P": 0.00230827015942337
+ },
+ "ischemic_stroke_MR": {
+  "GIGASTROKE 2022 ischemic stroke, European (GCST90104540)": {
+   "k": 59,
+   "beta": 0.000602156133125566,
+   "se": 0.0001371545456846724,
+   "OR50": 1.0305656297995975,
+   "OR50_lo": 1.0168063248065502,
+   "OR50_hi": 1.04451112410842,
+   "Q_p": 0.9396523981177825,
+   "finngen_same_variants_beta": 0.0008639972611005307,
+   "finngen_same_variants_se": 0.0001706952162929382
+  },
+  "MEGASTROKE 2018 ischemic stroke, European (GCST006908)": {
+   "k": 61,
+   "beta": 0.0006386068512998915,
+   "se": 0.00020147068932212922,
+   "OR50": 1.0324455852890118,
+   "OR50_lo": 1.012260769467327,
+   "OR50_hi": 1.053032893039698,
+   "Q_p": 0.5518897629792779,
+   "finngen_same_variants_beta": 0.0008666639119472068,
+   "finngen_same_variants_se": 0.00016496658700240836
+  }
+ },
+ "ischemic_primary": {
+  "pred_HR": 0.906117107048867,
+  "lo": 0.8646771761282471,
+  "hi": 0.9331636363983553,
+  "p_vs_observed": 0.07079902900817919,
+  "power": 0.3507114368303491
+ },
+ "ischemic_lifelong": {
+  "pred_HR": 0.7862748436772672,
+  "lo": 0.7481828137772005,
+  "hi": 0.8260388618028728,
+  "p_vs_observed": 0.00011373649768894814,
+  "power": 0.9703026287588372
+ },
+ "ischemic_fraction": {
+  "lifelong_HR": 0.7862748436772672,
+  "fraction_at_obs_lower_CI": 0.4381826123754693,
+  "fraction_est": -0.0833300600620239,
+  "fraction_est_lo": -0.6067169975280765,
+  "fraction_est_hi": 0.43524240448812584,
+  "design_fraction": 0.9021169371646932
+ },
+ "stroke_component_prediction_ischemic": {
+  "pred_HR": 0.9650613043730777,
+  "lo": 0.942647535278402,
+  "hi": 0.9814641831365793,
+  "p_vs_observed": 0.4749538522560379,
+  "power": 0.045668663582746016
+ }
+}
