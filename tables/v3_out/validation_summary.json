@@ -1,0 +1,11 @@
+{
+ "n": 177,
+ "agree": 158,
+ "explained": 19,
+ "disagree": 0,
+ "n_exact": 127,
+ "max_dbeta_exact": 1.687538997430238e-14,
+ "max_dse_exact": 3.3306690738754696e-15,
+ "wm_n": 37,
+ "wm_max_rel_se": 0.049660983872137396
+}

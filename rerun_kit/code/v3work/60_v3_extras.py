@@ -20,7 +20,7 @@ def holm(p):
     return adj
 def summ(ln,obs):
     so=ci_se(obs[1],obs[2]); m=float(np.median(ln)); z=(np.log(obs[0])-m)/np.sqrt(so**2+np.var(ln))
-    return dict(pred_HR=float(np.exp(m)),lo=float(np.exp(np.percentile(ln,2.5))),hi=float(np.exp(np.percentile(ln,97.5))),p_vs_observed=float(2*stats.norm.sf(abs(z))),power=float(stats.norm.cdf(abs(m)/so-1.96)))
+    return dict(pred_HR=float(np.exp(m)),lo=float(np.exp(np.percentile(ln,2.5))),hi=float(np.exp(np.percentile(ln,97.5))),p_vs_observed=float(2*stats.norm.sf(abs(z))),power=float(stats.norm.cdf(abs(m)/so-1.96)+stats.norm.cdf(-abs(m)/so-1.96)))
 def frac(lnlife,obs):
     Lm=float(np.median(lnlife)); lo=rng.normal(np.log(obs[0]),ci_se(obs[1],obs[2]),N)/lnlife
     return dict(lifelong_HR=float(np.exp(Lm)),fraction_at_obs_lower_CI=float(np.log(obs[1])/Lm),fraction_est=float(np.median(lo)),fraction_est_lo=float(np.percentile(lo,2.5)),fraction_est_hi=float(np.percentile(lo,97.5)),design_fraction=float(np.log(0.805)/Lm))

@@ -34,7 +34,7 @@ for s in 02_mr 10_prepare_mvmr 20_mr_locked 21_mvmr 22_translate_locked; do
   echo "   $s"; "$PY" $s.py > "$LOGS/$s.log" 2>&1 || { echo "FAIL in $s (see logs/$s.log)"; tail -15 "$LOGS/$s.log"; exit 1; }
 done
 cd "$WORK/v3work"
-for s in 50_v3_analyses 51_v3_new 52_ceiling 53_more 54_ldl_rho 60_v3_extras 61_v4_mr_endpoint 62_v4_instrument_flow 93_ledger_v4; do
+for s in 50_v3_analyses 51_v3_new 52_ceiling 53_more 54_ldl_rho 60_v3_extras 61_v4_mr_endpoint 62_v4_instrument_flow 63_v5_covariance 93_ledger_v4; do
   echo "   $s"; "$PY" $s.py > "$LOGS/$s.log" 2>&1 || { echo "FAIL in $s (see logs/$s.log)"; tail -15 "$LOGS/$s.log"; exit 1; }
 done
 echo "== 5/5 Compare with the numbers ledger"

@@ -17,7 +17,7 @@ def run(bc,sc,bs_,ss,w,rho_fixed=None,bmi=None,bmi_se=None,label=""):
     ln=-(eff*dl*rho); med=np.median(ln); hr=np.exp(med); lo,hi=np.exp(np.percentile(ln,[2.5,97.5]))
     # lifelong
     Lm=np.median(-(eff*dl)); frac_lo=np.log(0.90)/Lm; fe=np.log(1.02)/Lm
-    z=(np.log(1.02)-med)/np.sqrt(se_ci(.9,1.15)**2+np.var(ln)); p=2*stats.norm.sf(abs(z)); pw=stats.norm.cdf(abs(med)/SEt-1.959964)
+    z=(np.log(1.02)-med)/np.sqrt(se_ci(.9,1.15)**2+np.var(ln)); p=2*stats.norm.sf(abs(z)); pw=stats.norm.cdf(abs(med)/SEt-1.959964)+stats.norm.cdf(-abs(med)/SEt-1.959964)
     fe_hi=np.percentile(np.log(1.02)/(-(eff*dl)),97.5) if False else None
     flife=np.log(1.02)/(-(eff*dl)); fhi=np.percentile(flife,97.5); flo=np.percentile(flife,2.5)
     return dict(label=label,HR=hr,lo=lo,hi=hi,p=p,power=pw,frac_bound=frac_lo,fe_hi=fhi,design=np.log(0.805)/Lm)

@@ -1,0 +1,592 @@
+[
+ {
+  "doi": "10.1056/NEJMoa2610159",
+  "docs": [
+   "Letter",
+   "Technical report"
+  ],
+  "ref": "Cho L, Nicholls SJ, Frndak S, et al. Pelacarsen and cardiovascular outcomes in patients with high lipoprotein(a). N Engl J Med. Published online November 7, 2026. doi:10.1056/NEJMoa2610159",
+  "authors": [
+   "Cho",
+   "Nicholls",
+   "Frndak",
+   "Wolski"
+  ],
+  "year": [
+   2026,
+   11,
+   7
+  ],
+  "online": [
+   2026,
+   11,
+   7
+  ],
+  "journal": "N Engl J Med",
+  "page": "NEJMoa2610159",
+  "title": "Pelacarsen and Cardiovascular Outcomes in Patients with High Lipoprotein(a)"
+ },
+ {
+  "doi": "10.1001/jamacardio.2018.1470",
+  "docs": [
+   "Letter",
+   "Technical report"
+  ],
+  "ref": "Burgess S, Ference BA, Staley JR, et al. Association of LPA variants with risk of coronary disease and the implications for lipoprotein(a)-lowering therapies: a Mendelian randomization analysis. JAMA Cardiol. 2018;3:619-627. doi:10.1001/jamacardio.2018.1470",
+  "authors": [
+   "Burgess",
+   "Ference",
+   "Staley",
+   "Freitag"
+  ],
+  "year": [
+   2018,
+   7,
+   1
+  ],
+  "print": [
+   2018,
+   7,
+   1
+  ],
+  "journal": "JAMA Cardiol",
+  "volume": "3",
+  "issue": "7",
+  "page": "619",
+  "title": "Association of<i>LPA</i>Variants With Risk of Coronary Disease and the Implications for Lipoprotein(a)-Lowering Therapies"
+ },
+ {
+  "doi": "10.1056/EVIDoa2600373",
+  "docs": [
+   "Letter",
+   "Technical report"
+  ],
+  "ref": "Nissen SE, Cho L, Frndak S, et al. Extended analyses of pelacarsen and cardiovascular outcomes in patients with high lipoprotein(a). NEJM Evid. 2026;5(12). doi:10.1056/EVIDoa2600373",
+  "authors": [
+   "Nissen",
+   "Cho",
+   "Frndak",
+   "Wolski"
+  ],
+  "year": [
+   2026,
+   11,
+   24
+  ],
+  "print": [
+   2026,
+   11,
+   24
+  ],
+  "journal": "NEJM Evidence",
+  "volume": "5",
+  "issue": "12",
+  "title": "Extended Analyses of Pelacarsen and Cardiovascular Outcomes in Patients with High Lipoprotein(a)"
+ },
+ {
+  "doi": "10.1038/s41586-022-05473-8",
+  "docs": [
+   "Letter",
+   "Technical report"
+  ],
+  "ref": "Kurki MI, Karjalainen J, Palta P, et al. FinnGen provides genetic insights from a well-phenotyped isolated population. Nature. 2023;613:508-518. doi:10.1038/s41586-022-05473-8",
+  "authors": [
+   "Kurki",
+   "Karjalainen",
+   "Palta",
+   "Sipilä"
+  ],
+  "year": [
+   2023,
+   1,
+   18
+  ],
+  "online": [
+   2023,
+   1,
+   18
+  ],
+  "print": [
+   2023,
+   1,
+   19
+  ],
+  "journal": "Nature",
+  "volume": "613",
+  "issue": "7944",
+  "page": "508-518",
+  "title": "FinnGen provides genetic insights from a well-phenotyped isolated population"
+ },
+ {
+  "doi": "10.1016/S0140-6736(10)61350-5",
+  "docs": [
+   "Letter",
+   "Technical report"
+  ],
+  "ref": "Cholesterol Treatment Trialists' (CTT) Collaboration. Efficacy and safety of more intensive lowering of LDL cholesterol: a meta-analysis of data from 170,000 participants in 26 randomised trials. Lancet. 2010;376:1670-1681. doi:10.1016/S0140-6736(10)61350-5",
+  "authors": [
+   "Cholesterol Treatment Trialists' (CTT) Collaboration"
+  ],
+  "year": [
+   2010,
+   11
+  ],
+  "print": [
+   2010,
+   11
+  ],
+  "journal": "The Lancet",
+  "volume": "376",
+  "issue": "9753",
+  "page": "1670-1681",
+  "title": "Efficacy and safety of more intensive lowering of LDL cholesterol: a meta-analysis of data from 170 000 participants in 26 randomised trials"
+ },
+ {
+  "doi": "10.1001/jamacardio.2019.1041",
+  "docs": [
+   "Technical report"
+  ],
+  "ref": "Lamina C, Kronenberg F; Lp(a)-GWAS-Consortium. Estimation of the required lipoprotein(a)-lowering therapeutic effect size for reduction in coronary heart disease outcomes. JAMA Cardiol. 2019;4:575-579. doi:10.1001/jamacardio.2019.1041",
+  "authors": [
+   "Lamina",
+   "Kronenberg",
+   "for the Lp(a)-GWAS-Consortium"
+  ],
+  "year": [
+   2019,
+   6,
+   1
+  ],
+  "print": [
+   2019,
+   6,
+   1
+  ],
+  "journal": "JAMA Cardiol",
+  "volume": "4",
+  "issue": "6",
+  "page": "575",
+  "title": "Estimation of the Required Lipoprotein(a)-Lowering Therapeutic Effect Size for Reduction in Coronary Heart Disease Outcomes"
+ },
+ {
+  "doi": "10.1016/j.jacc.2012.09.017",
+  "docs": [
+   "Technical report"
+  ],
+  "ref": "Ference BA, Yoo W, Alesh I, et al. Effect of long-term exposure to lower low-density lipoprotein cholesterol beginning early in life on the risk of coronary heart disease. J Am Coll Cardiol. 2012;60:2631-2639. doi:10.1016/j.jacc.2012.09.017",
+  "authors": [
+   "Ference",
+   "Yoo",
+   "Alesh",
+   "Mahajan"
+  ],
+  "year": [
+   2012,
+   12
+  ],
+  "print": [
+   2012,
+   12
+  ],
+  "journal": "Journal of the American College of Cardiology",
+  "volume": "60",
+  "issue": "25",
+  "page": "2631-2639",
+  "title": "Effect of Long-Term Exposure to Lower Low-Density Lipoprotein Cholesterol Beginning Early in Life on the Risk of Coronary Heart Disease"
+ },
+ {
+  "doi": "10.1038/s41588-022-01233-6",
+  "docs": [
+   "Technical report"
+  ],
+  "ref": "Aragam KG, Jiang T, Goel A, et al. Discovery and systematic characterization of risk variants and genes for coronary artery disease in over a million participants. Nat Genet. 2022;54:1803-1815. doi:10.1038/s41588-022-01233-6",
+  "authors": [
+   "Aragam",
+   "Jiang",
+   "Goel",
+   "Kanoni"
+  ],
+  "year": [
+   2022,
+   12
+  ],
+  "online": [
+   2022,
+   12,
+   6
+  ],
+  "print": [
+   2022,
+   12
+  ],
+  "journal": "Nat Genet",
+  "volume": "54",
+  "issue": "12",
+  "page": "1803-1815",
+  "title": "Discovery and systematic characterization of risk variants and genes for coronary artery disease in over a million participants"
+ },
+ {
+  "doi": "10.1093/ije/dyv080",
+  "docs": [
+   "Technical report"
+  ],
+  "ref": "Bowden J, Davey Smith G, Burgess S. Mendelian randomization with invalid instruments: effect estimation and bias detection through Egger regression. Int J Epidemiol. 2015;44:512-525. doi:10.1093/ije/dyv080",
+  "authors": [
+   "Bowden",
+   "Davey Smith",
+   "Burgess"
+  ],
+  "year": [
+   2015,
+   4,
+   1
+  ],
+  "online": [
+   2015,
+   6,
+   6
+  ],
+  "print": [
+   2015,
+   4,
+   1
+  ],
+  "journal": "International Journal of Epidemiology",
+  "volume": "44",
+  "issue": "2",
+  "page": "512-525",
+  "title": "Mendelian randomization with invalid instruments: effect estimation and bias detection through Egger regression"
+ },
+ {
+  "doi": "10.1371/journal.pgen.1007081",
+  "docs": [
+   "Technical report"
+  ],
+  "ref": "Hemani G, Tilling K, Davey Smith G. Orienting the causal relationship between imprecisely measured traits using GWAS summary data. PLoS Genet. 2017;13:e1007081. doi:10.1371/journal.pgen.1007081",
+  "authors": [
+   "Hemani",
+   "Tilling",
+   "Davey Smith"
+  ],
+  "year": [
+   2017,
+   11,
+   17
+  ],
+  "online": [
+   2017,
+   11,
+   17
+  ],
+  "journal": "PLoS Genet",
+  "volume": "13",
+  "issue": "11",
+  "page": "e1007081",
+  "title": "Orienting the causal relationship between imprecisely measured traits using GWAS summary data"
+ },
+ {
+  "doi": "10.1056/NEJMoa2211023",
+  "docs": [
+   "Technical report"
+  ],
+  "ref": "O'Donoghue ML, Rosenson RS, Gencer B, et al. Small interfering RNA to reduce lipoprotein(a) in cardiovascular disease. N Engl J Med. 2022;387:1855-1864. doi:10.1056/NEJMoa2211023",
+  "authors": [
+   "O’Donoghue",
+   "Rosenson",
+   "Gencer",
+   "López"
+  ],
+  "year": [
+   2022,
+   11,
+   17
+  ],
+  "print": [
+   2022,
+   11,
+   17
+  ],
+  "journal": "N Engl J Med",
+  "volume": "387",
+  "issue": "20",
+  "page": "1855-1864",
+  "title": "Small Interfering RNA to Reduce Lipoprotein(a) in Cardiovascular Disease"
+ },
+ {
+  "doi": "10.1056/NEJMoa2415818",
+  "docs": [
+   "Technical report"
+  ],
+  "ref": "Nissen SE, Ni W, Shen X, et al. Lepodisiran — a long-duration small interfering RNA targeting lipoprotein(a). N Engl J Med. 2025;392:1673-1683. doi:10.1056/NEJMoa2415818",
+  "authors": [
+   "Nissen",
+   "Ni",
+   "Shen",
+   "Wang"
+  ],
+  "year": [
+   2025,
+   5
+  ],
+  "print": [
+   2025,
+   5
+  ],
+  "journal": "N Engl J Med",
+  "volume": "392",
+  "issue": "17",
+  "page": "1673-1683",
+  "title": "Lepodisiran — A Long-Duration Small Interfering RNA Targeting Lipoprotein(a)"
+ },
+ {
+  "doi": "10.1161/ATVBAHA.120.315291",
+  "docs": [
+   "Technical report"
+  ],
+  "ref": "Patel AP, Wang M, Pirruccello JP, et al. Lp(a) (lipoprotein[a]) concentrations and incident atherosclerotic cardiovascular disease. Arterioscler Thromb Vasc Biol. 2021;41:465-474. doi:10.1161/ATVBAHA.120.315291",
+  "authors": [
+   "Patel",
+   "Wang",
+   "Pirruccello",
+   "Ellinor"
+  ],
+  "year": [
+   2021,
+   1
+  ],
+  "print": [
+   2021,
+   1
+  ],
+  "journal": "ATVB",
+  "volume": "41",
+  "issue": "1",
+  "page": "465-474",
+  "title": "Lp(a) (Lipoprotein[a]) Concentrations and Incident Atherosclerotic Cardiovascular Disease"
+ },
+ {
+  "doi": "10.1002/sim.9133",
+  "docs": [
+   "Technical report"
+  ],
+  "ref": "Sanderson E, Spiller W, Bowden J. Testing and correcting for weak and pleiotropic instruments in two-sample multivariable Mendelian randomization. Stat Med. 2021;40:5434-5452. doi:10.1002/sim.9133",
+  "authors": [
+   "Sanderson",
+   "Spiller",
+   "Bowden"
+  ],
+  "year": [
+   2021,
+   8,
+   2
+  ],
+  "online": [
+   2021,
+   8,
+   2
+  ],
+  "print": [
+   2021,
+   11,
+   10
+  ],
+  "journal": "Statistics in Medicine",
+  "volume": "40",
+  "issue": "25",
+  "page": "5434-5452",
+  "title": "Testing and correcting for weak and pleiotropic instruments in two‐sample multivariable Mendelian randomization"
+ },
+ {
+  "doi": "10.1002/gepi.21965",
+  "docs": [
+   "Technical report"
+  ],
+  "ref": "Bowden J, Davey Smith G, Haycock PC, Burgess S. Consistent estimation in Mendelian randomization with some invalid instruments using a weighted median estimator. Genet Epidemiol. 2016;40:304-314. doi:10.1002/gepi.21965",
+  "authors": [
+   "Bowden",
+   "Davey Smith",
+   "Haycock",
+   "Burgess"
+  ],
+  "year": [
+   2016,
+   4,
+   7
+  ],
+  "online": [
+   2016,
+   4,
+   7
+  ],
+  "print": [
+   2016,
+   5
+  ],
+  "journal": "Genetic Epidemiology",
+  "volume": "40",
+  "issue": "4",
+  "page": "304-314",
+  "title": "Consistent Estimation in Mendelian Randomization with Some Invalid Instruments Using a Weighted Median Estimator"
+ },
+ {
+  "doi": "10.1038/s41586-022-05165-3",
+  "docs": [
+   "Technical report"
+  ],
+  "ref": "Mishra A, Malik R, Hachiya T, et al. Stroke genetics informs drug discovery and risk prediction across ancestries. Nature. 2022;611:115-123. doi:10.1038/s41586-022-05165-3",
+  "authors": [
+   "Mishra",
+   "Malik",
+   "Hachiya",
+   "Jürgenson"
+  ],
+  "year": [
+   2022,
+   9,
+   30
+  ],
+  "online": [
+   2022,
+   9,
+   30
+  ],
+  "print": [
+   2022,
+   11,
+   3
+  ],
+  "journal": "Nature",
+  "volume": "611",
+  "issue": "7934",
+  "page": "115-123",
+  "title": "Stroke genetics informs drug discovery and risk prediction across ancestries"
+ },
+ {
+  "doi": "10.1038/s41588-018-0058-3",
+  "docs": [
+   "Technical report"
+  ],
+  "ref": "Malik R, Chauhan G, Traylor M, et al. Multiancestry genome-wide association study of 520,000 subjects identifies 32 loci associated with stroke and stroke subtypes. Nat Genet. 2018;50:524-537. doi:10.1038/s41588-018-0058-3",
+  "authors": [
+   "Malik",
+   "Chauhan",
+   "Traylor",
+   "Sargurupremraj"
+  ],
+  "year": [
+   2018,
+   3,
+   12
+  ],
+  "online": [
+   2018,
+   3,
+   12
+  ],
+  "print": [
+   2018,
+   4
+  ],
+  "journal": "Nat Genet",
+  "volume": "50",
+  "issue": "4",
+  "page": "524-537",
+  "title": "Multiancestry genome-wide association study of 520,000 subjects identifies 32 loci associated with stroke and stroke subtypes"
+ },
+ {
+  "doi": "10.1038/s41588-018-0099-7",
+  "docs": [
+   "Technical report"
+  ],
+  "ref": "Verbanck M, Chen CY, Neale B, Do R. Detection of widespread horizontal pleiotropy in causal relationships inferred from Mendelian randomization between complex traits and diseases. Nat Genet. 2018;50:693-698. doi:10.1038/s41588-018-0099-7",
+  "authors": [
+   "Verbanck",
+   "Chen",
+   "Neale",
+   "Do"
+  ],
+  "year": [
+   2018,
+   4,
+   23
+  ],
+  "online": [
+   2018,
+   4,
+   23
+  ],
+  "print": [
+   2018,
+   5
+  ],
+  "journal": "Nat Genet",
+  "volume": "50",
+  "issue": "5",
+  "page": "693-698",
+  "title": "Detection of widespread horizontal pleiotropy in causal relationships inferred from Mendelian randomization between complex traits and diseases"
+ },
+ {
+  "doi": "10.1002/sim.6835",
+  "docs": [
+   "Technical report"
+  ],
+  "ref": "Burgess S, Dudbridge F, Thompson SG. Combining information on multiple instrumental variables in Mendelian randomization: comparison of allele score and summarized data methods. Stat Med. 2016;35:1880-1906. doi:10.1002/sim.6835",
+  "authors": [
+   "Burgess",
+   "Dudbridge",
+   "Thompson"
+  ],
+  "year": [
+   2015,
+   12,
+   13
+  ],
+  "online": [
+   2015,
+   12,
+   13
+  ],
+  "print": [
+   2016,
+   5,
+   20
+  ],
+  "journal": "Statist. Med.",
+  "volume": "35",
+  "issue": "11",
+  "page": "1880-1906",
+  "title": "Combining information on multiple instrumental variables in Mendelian randomization: comparison of allele score and summarized data methods"
+ },
+ {
+  "doi": "10.1038/ng.3406",
+  "docs": [
+   "Technical report"
+  ],
+  "ref": "Bulik-Sullivan B, Finucane HK, Anttila V, et al. An atlas of genetic correlations across human diseases and traits. Nat Genet. 2015;47:1236-1241. doi:10.1038/ng.3406",
+  "authors": [
+   "ReproGen Consortium",
+   "Bulik-Sullivan",
+   "Psychiatric Genomics Consortium",
+   "Genetic Consortium for Anorexia Nervosa of the Wellcome Trust Case Control Consortium 3"
+  ],
+  "year": [
+   2015,
+   9,
+   28
+  ],
+  "online": [
+   2015,
+   9,
+   28
+  ],
+  "print": [
+   2015,
+   11
+  ],
+  "journal": "Nat Genet",
+  "volume": "47",
+  "issue": "11",
+  "page": "1236-1241",
+  "title": "An atlas of genetic correlations across human diseases and traits"
+ }
+]

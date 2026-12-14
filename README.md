@@ -6,7 +6,7 @@ Repository: https://github.com/thisisalimirza/lpagwas_mr
 
 ## What the analysis does
 Two-sample Mendelian randomization of lipoprotein(a) [Lp(a)] on coronary heart disease and stroke (UK Biobank Lp(a), Neale Lab round 2,
-n=273,896; FinnGen release 12 I9_CHD, I9_STR and I9_MI_STRICT; 68 independent LPA-region variants), translated into a predicted
+n=273,896; FinnGen release 12 I9_CHD, I9_STR and I9_MI_STRICT; 68 LD-clumped LPA-region variants (r²<0.01 within 2 Mb)), translated into a predicted
 Lp(a)HORIZON hazard ratio and compared with the published trial result. Only public, de-identified summary statistics are used.
 
 ## Layout

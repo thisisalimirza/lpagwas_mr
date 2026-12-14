@@ -55,7 +55,7 @@ def mace_ln(bc,bs,delta,r,w=W,share=CVD_CORONARY_SHARE,bmi=None):
     return -(eff*delta*r)
 def summ(ln,obs=None,se_trial=SE_T):
     d=dict(pred_HR=np.exp(np.median(ln)),lo=np.exp(np.percentile(ln,2.5)),hi=np.exp(np.percentile(ln,97.5)),
-           power=stats.norm.cdf(abs(np.median(ln))/se_trial-1.96))
+           power=stats.norm.cdf(abs(np.median(ln))/se_trial-1.96)+stats.norm.cdf(-abs(np.median(ln))/se_trial-1.96))
     if obs:
         so=ci_se(obs[1],obs[2]); z=(np.log(obs[0])-np.median(ln))/np.sqrt(so**2+np.var(ln)); d["p_consistency"]=2*(1-stats.norm.cdf(abs(z)))
     return d

@@ -65,6 +65,11 @@ for k in ["ld_aware_prediction","presso_prediction"]:
     x=V4J[k]; add(f"Prediction with {k.replace('_prediction','')} estimates",f"HR {x['pred_HR']:.3f} ({x['lo']:.3f}-{x['hi']:.3f}); P={x['p_vs_observed']:.4f}; upper fraction {x['fraction_est_hi']:.3f}; design fraction {x['design_fraction']:.3f}","v3work/out/v4_mr_endpoint.json")
 L4=V4J["loo"]; add("Leave-one-out point prediction range",f"{L4['point_pred_range'][0]:.3f}-{L4['point_pred_range'][1]:.3f} (all {L4['point_pred_full']:.3f}); fraction at lower CI {L4['fraction_bound_range'][0]:.3f}-{L4['fraction_bound_range'][1]:.3f}","v3work/out/v4_mr_endpoint.json")
 f4=FL4["FinnGen_I9_CHD"]; add("Instrument flow (identical for CHD, STR, MI)","; ".join(f"{k} {v}" for k,v in f4.items()),"v3work/out/v4_instrument_flow.json")
+CV=json.load(open(X+"v5_covariance.json")); CR={round(r["rho"],3):r for r in CV["rows"]}
+add("CHD-stroke estimate correlation used in sensitivity (cross-trait LDSC)",f"{CV['rho_mr_estimates']:.4f}; LDSC error correlation {CV['rho_error_ldsc']:.4f}","v3work/out/v5_covariance.json")
+for rr in CV["rows"]:
+    q=rr["primary_041"]; l=rr["lifelong"]; w=rr["ldl_own_share"]; sh=rr["share"]
+    add(f"Covariance sensitivity, correlation {rr['rho']:.3f}",f"primary HR {q['pred_HR']:.4f} ({q['lo']:.4f}-{q['hi']:.4f}) P={q['p']:.4f} power {q['power']:.4f}; lifelong {l['pred_HR']:.4f} ({l['lo']:.4f}-{l['hi']:.4f}); share {sh['est']:.4f} ({sh['lo']:.4f} to {sh['hi']:.4f}); own-LDL HR {w['pred_HR']:.4f} ({w['lo']:.4f}-{w['hi']:.4f}) P={w['p']:.4f}","v3work/out/v5_covariance.json")
 with open(B+"v3/numbers_ledger.csv","w",newline="") as f:
     w=csv.writer(f); w.writerow(["claim","value","source_output_file"]); w.writerows(rows)
 print(len(rows))

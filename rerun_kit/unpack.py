@@ -9,6 +9,7 @@ for f in glob.glob(os.path.join(K,"data","*.tsv.gz")):
     if b.endswith(".h.tsv.gz"): shutil.copy2(f,os.path.join(W,"data",b)); continue
     with gzip.open(f,"rb") as a, open(os.path.join(W,"data",b[:-3]),"wb") as o: shutil.copyfileobj(a,o)
 for f in glob.glob(os.path.join(K,"data","ld","*")): shutil.copy2(f,os.path.join(W,"data","ld"))
+for f in glob.glob(os.path.join(K,"data","*.json")): shutil.copy2(f,os.path.join(W,"v3work","locked"))
 bad=0
 for line in open(os.path.join(K,"data","SHA256SUMS.txt")):
     h,n=line.split()

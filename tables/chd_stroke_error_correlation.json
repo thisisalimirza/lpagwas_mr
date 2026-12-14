@@ -1,0 +1,32 @@
+{
+ "method_primary": "cross-trait LD-score-regression intercept (1000G Phase 3 EUR HapMap3 LD scores)",
+ "n_variants": 1178825,
+ "ldsc": {
+  "intercept": 0.10794226613548685,
+  "intercept_se": 0.006257821258428712,
+  "slope": 0.004701235081941635,
+  "slope_se": 0.0005312380743314848,
+  "single_trait_intercepts": [
+   1.1640310157169584,
+   1.0480707938693459
+  ],
+  "mean_chi2": [
+   1.5437796395033312,
+   1.1652902455493772
+  ]
+ },
+ "error_correlation_ldsc": 0.10794226613548685,
+ "error_correlation_ldsc_se": 0.006257821258428712,
+ "shared_control_formula_upper_bound": 0.08868471399693056,
+ "finngen_counts": {
+  "CHD": [
+   56650,
+   443698
+  ],
+  "STR": [
+   34110,
+   450023
+  ]
+ },
+ "ldsc_reference": "Bulik-Sullivan et al., Nat Genet 2015;47:1236-1241 (cross-trait LD score regression); Lin & Sullivan, Am J Hum Genet 2009;85:862-872 (shared controls)"
+}

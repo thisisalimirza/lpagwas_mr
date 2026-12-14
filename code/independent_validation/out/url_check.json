@@ -1,0 +1,101 @@
+[
+ {
+  "n": "Repo API (unauthenticated)",
+  "u": "https://api.github.com/repos/thisisalimirza/lpagwas_mr",
+  "status": 403,
+  "final": "https://api.github.com/repos/thisisalimirza/lpagwas_mr",
+  "info": "private=undefined visibility=undefined default=undefined pushed=undefined"
+ },
+ {
+  "n": "Repo tags API",
+  "u": "https://api.github.com/repos/thisisalimirza/lpagwas_mr/tags",
+  "status": 403,
+  "final": "https://api.github.com/repos/thisisalimirza/lpagwas_mr/tags",
+  "info": "{\"message\":\"API rate limit exceeded for 3.209.66.12. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)\",\"documentation_url\":\"https://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limiting\"}\n"
+ },
+ {
+  "n": "UK Biobank Neale Lab",
+  "u": "http://www.nealelab.is/uk-biobank",
+  "status": 200,
+  "final": "http://www.nealelab.is/uk-biobank",
+  "info": "UK Biobank &mdash; Neale lab"
+ },
+ {
+  "n": "FinnGen R12 results access",
+  "u": "https://www.finngen.fi/en/access_results",
+  "status": 200,
+  "final": "https://www.finngen.fi/en/access_results",
+  "info": "Access results | FinnGen"
+ },
+ {
+  "n": "1000 Genomes",
+  "u": "https://www.internationalgenome.org",
+  "status": 200,
+  "final": "https://www.internationalgenome.org/",
+  "info": "1000 Genomes | A Deep Catalog of Human Genetic Variation"
+ },
+ {
+  "n": "ClinicalTrials.gov NCT04023552 (Lp(a)HORIZON)",
+  "u": "https://clinicaltrials.gov/api/v2/studies/NCT04023552?fields=protocolSection.identificationModule",
+  "status": 200,
+  "final": "https://clinicaltrials.gov/api/v2/studies/NCT04023552?fields=protocolSection.identificationModule",
+  "info": "Assessing the Impact of Lipoprotein (a) Lowering With Pelacarsen (TQJ230) on Major Cardiovascular Events in Patients With CVD"
+ },
+ {
+  "n": "ClinicalTrials.gov NCT06292013 (ACCLAIM-Lp(a))",
+  "u": "https://clinicaltrials.gov/api/v2/studies/NCT06292013?fields=protocolSection.identificationModule",
+  "status": 200,
+  "final": "https://clinicaltrials.gov/api/v2/studies/NCT06292013?fields=protocolSection.identificationModule",
+  "info": "A Study to Investigate the Effect of Lepodisiran on the Reduction of Major Adverse Cardiovascular Events in Adults With Elevated Lipoprotein(a) - ACCLAIM-Lp(a)"
+ },
+ {
+  "n": "ClinicalTrials.gov NCT05581303 (OCEAN(a)-Outcomes)",
+  "u": "https://clinicaltrials.gov/api/v2/studies/NCT05581303?fields=protocolSection.identificationModule",
+  "status": 200,
+  "final": "https://clinicaltrials.gov/api/v2/studies/NCT05581303?fields=protocolSection.identificationModule",
+  "info": "Olpasiran Trials of Cardiovascular Events and Lipoprotein(a) Reduction (OCEAN(a)) - Outcomes Trial"
+ },
+ {
+  "n": "GWAS Catalog GCST90132314 (Aragam CAD)",
+  "u": "https://www.ebi.ac.uk/gwas/rest/api/studies/GCST90132314",
+  "status": "ERR SyntaxError: Unexpected token 'T', \"This legac\"... is not valid JSON"
+ },
+ {
+  "n": "Repo v1.1 tag page",
+  "u": "https://github.com/thisisalimirza/lpagwas_mr/tree/v1.1",
+  "status": 200,
+  "final": "https://github.com/thisisalimirza/lpagwas_mr/tree/v1.1",
+  "info": "GitHub - thisisalimirza/lpagwas_mr at v1.1 · GitHub"
+ },
+ {
+  "n": "Repo page",
+  "u": "https://github.com/thisisalimirza/lpagwas_mr",
+  "status": 200,
+  "final": "https://github.com/thisisalimirza/lpagwas_mr",
+  "info": "GitHub - thisisalimirza/lpagwas_mr · GitHub"
+ },
+ {
+  "n": "GWAS Catalog GCST006908 (MEGASTROKE IS EUR)",
+  "u": "https://www.ebi.ac.uk/gwas/rest/api/studies/GCST006908",
+  "status": "ERR SyntaxError: Unexpected token 'T', \"This legac\"... is not valid JSON"
+ },
+ {
+  "n": "GWAS Catalog GCST90104540 (GIGASTROKE IS EUR)",
+  "u": "https://www.ebi.ac.uk/gwas/rest/api/studies/GCST90104540",
+  "status": "ERR SyntaxError: Unexpected token 'T', \"This legac\"... is not valid JSON"
+ },
+ {
+  "n": "Repo technical report",
+  "u": "https://github.com/thisisalimirza/lpagwas_mr/blob/main/docs/technical_report.pdf",
+  "status": 200,
+  "final": "https://github.com/thisisalimirza/lpagwas_mr/blob/main/docs/technical_report.pdf",
+  "info": "lpagwas_mr/docs/technical_report.pdf at main · thisisalimirza/lpagwas_mr · GitHub"
+ },
+ {
+  "n": "Neale UKB GWAS manifest (Lp(a) field 30790)",
+  "u": "https://docs.google.com/spreadsheets/d/1kvPoupSzsSFBNSztMzl04xMoSC3Kcx3CrjVf4yBmESU/edit",
+  "status": 200,
+  "final": "https://docs.google.com/spreadsheets/d/1kvPoupSzsSFBNSztMzl04xMoSC3Kcx3CrjVf4yBmESU/edit",
+  "info": "UKBB GWAS Imputed v3 - File Manifest Release 20180731 - Google Sheets"
+ }
+]

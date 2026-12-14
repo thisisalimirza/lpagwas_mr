@@ -1,7 +1,7 @@
 claim,value,source_output_file
 Primary predicted HR (LDL-equivalence scaling),0.903 (0.861-0.931),analysis/locked/translation_locked.tsv
 Primary predicted vs observed P,0.0646,analysis/locked/translation_locked.tsv
-Primary estimated power,0.368,analysis/locked/translation_locked.tsv
+Primary estimated power,0.369,analysis/locked/translation_locked.tsv
 Lifelong predicted HR,0.7806 (0.7426-0.8203),analysis/locked/translation_locked.tsv
 Lifelong vs observed P,7.40e-05,analysis/locked/translation_locked.tsv
 LDL-equivalence fraction rho,0.41035,analysis/locked/reversibility.json
@@ -147,3 +147,8 @@ Prediction with ld_aware estimates,HR 0.896 (0.851-0.926); P=0.0507; upper fract
 Prediction with presso estimates,HR 0.900 (0.858-0.926); P=0.0553; upper fraction 0.402; design fraction 0.841,v3work/out/v4_mr_endpoint.json
 Leave-one-out point prediction range,0.888-0.910 (all 0.903); fraction at lower CI 0.363-0.458,v3work/out/v4_mr_endpoint.json
 "Instrument flow (identical for CHD, STR, MI)",exposure_rows_extracted 22331; exposure_n 273896; P<5e-8 8414; MAF>=0.01 6445; INFO>=0.8 6445; LPA_region 6427; matched_by_rsID 5595; palindromic_removed 795; after_allele_alignment 4739; allele_mismatch_removed 61; in_LD_reference 4560; clumped_r2<0.01_2Mb 68,v3work/out/v4_instrument_flow.json
+CHD-stroke estimate correlation used in sensitivity (cross-trait LDSC),0.1079; LDSC error correlation 0.1079,v3work/out/v5_covariance.json
+"Covariance sensitivity, correlation 0.000",primary HR 0.9034 (0.8611-0.9310) P=0.0646 power 0.3685; lifelong 0.7806 (0.7426-0.8203); share -0.0795 (-0.5899 to 0.4221); own-LDL HR 0.8815 (0.8380-0.9127) P=0.0274,v3work/out/v5_covariance.json
+"Covariance sensitivity, correlation 0.108",primary HR 0.9034 (0.8609-0.9312) P=0.0647 power 0.3685; lifelong 0.7806 (0.7419-0.8211); share -0.0795 (-0.5905 to 0.4223); own-LDL HR 0.8815 (0.8378-0.9130) P=0.0276,v3work/out/v5_covariance.json
+"Covariance sensitivity, correlation 0.250",primary HR 0.9035 (0.8606-0.9314) P=0.0649 power 0.3685; lifelong 0.7806 (0.7409-0.8222); share -0.0795 (-0.5911 to 0.4224); own-LDL HR 0.8815 (0.8374-0.9134) P=0.0277,v3work/out/v5_covariance.json
+"Covariance sensitivity, correlation 0.500",primary HR 0.9034 (0.8601-0.9319) P=0.0653 power 0.3685; lifelong 0.7806 (0.7393-0.8239); share -0.0795 (-0.5919 to 0.4230); own-LDL HR 0.8815 (0.8368-0.9140) P=0.0280,v3work/out/v5_covariance.json

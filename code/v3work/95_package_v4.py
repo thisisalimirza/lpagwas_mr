@@ -15,11 +15,16 @@ shutil.rmtree(PR,ignore_errors=True); os.makedirs(PR+"code/analysis"); os.makedi
 for f in ["02_mr.py","10_prepare_mvmr.py","20_mr_locked.py","21_mvmr.py","22_translate_locked.py","docs_common.py"]: shutil.copy2(B+"analysis/"+f,PR+"code/analysis/")
 pub=["50_v3_analyses.py","51_v3_new.py","52_ceiling.py","53_more.py","54_ldl_rho.py","60_v3_extras.py","61_v4_mr_endpoint.py","62_v4_instrument_flow.py","70_fig_main.py","71_figs_supp.py",
  "80_letter_v4.py","82_supplement_v4.py","82b_methods.py","82b_tables.py","82c_methods_v4.py","82c_tables_v4.py","83_abstracts_v4.py",
- "90_audit_tables.py","91_audit_s2.py","92_audit_s2b.py","93_ledger_v4.py","94_verify_numbers_v4.py","96_audit_v4_tables.py","97_compare_independent.py","95_package_v4.py","v3_common.py","extract_ldl_rsid.py","ldl_minor.py","tile_pages.py"]
+ "90_audit_tables.py","91_audit_s2.py","92_audit_s2b.py","93_ledger_v4.py","94_verify_numbers_v4.py","96_audit_v4_tables.py","97_compare_independent.py","95_package_v4.py","63_v5_covariance.py","84b_validation_report.py","84c_admin_report.py","v3_common.py","extract_ldl_rsid.py","ldl_minor.py","tile_pages.py"]
 for f in pub:
     if os.path.exists(B+"v3work/"+f): shutil.copy2(B+"v3work/"+f,PR+"code/v3work/")
 os.makedirs(PR+"code/independent_recompute")
 for _f in ["indep_mr.py","indep_pred.py","indep_mr.json"]: shutil.copy2("/workspace/lpa-horizon/v4audit/"+_f,PR+"code/independent_recompute/")
+os.makedirs(PR+"code/independent_validation/in"); os.makedirs(PR+"code/independent_validation/out")
+for _f in ["R_validation_part12.R","R_validation_part3.R","export_mvmr.py","compare.py","compare2.py"]: shutil.copy2(B+"valid/"+_f,PR+"code/independent_validation/")
+for _f in glob.glob(B+"valid/in/*.tsv"): shutil.copy2(_f,PR+"code/independent_validation/in/")
+for _f in glob.glob(B+"valid/out/*"):
+    if _f.endswith((".csv",".json",".rds")) and os.path.basename(_f) not in ("sentence_diff.json","checks_v5.json"): shutil.copy2(_f,PR+"code/independent_validation/out/")
 shutil.copy2(B+"data/ld/build_ldlref.sh",PR+"code/"); shutil.copy2(B+"data/match_fg.sh",PR+"code/"); shutil.copy2(B+"build_kit.py",PR+"code/")
 for f in glob.glob(B+"analysis/locked/*")+glob.glob(B+"v3work/locked/*"):
     if os.path.isfile(f) and not os.path.basename(f).startswith("chk4_"): shutil.copy2(f,PR+"tables/")
@@ -55,7 +60,7 @@ Repository: {REPO}
 
 ## What the analysis does
 Two-sample Mendelian randomization of lipoprotein(a) [Lp(a)] on coronary heart disease and stroke (UK Biobank Lp(a), Neale Lab round 2,
-n=273,896; FinnGen release 12 I9_CHD, I9_STR and I9_MI_STRICT; 68 independent LPA-region variants), translated into a predicted
+n=273,896; FinnGen release 12 I9_CHD, I9_STR and I9_MI_STRICT; 68 LD-clumped LPA-region variants (r²<0.01 within 2 Mb)), translated into a predicted
 Lp(a)HORIZON hazard ratio and compared with the published trial result. Only public, de-identified summary statistics are used.
 
 ## Layout
@@ -113,8 +118,8 @@ table(d,["Item","v3","v4"],[
  ["Public repository","Code and tables only; data not redistributed","Data extracts included under provider terms (DATA_TERMS.md); independent recomputation code included"],
  ["Letter reference 3","Bycroft et al., UK Biobank resource (Nature 2018)","Nissen et al., NEJM Evidence extended analyses (2026); UK Biobank cited by URL"],
  ["0.805 wording","'Design assumption'","Overall HR assumed in the power calculation (0.90 year 1, 0.764 thereafter); comparison labelled post hoc"],
- ["42% wording","'allows at most about 42%'","'Under the primary genetic and endpoint-weighting assumptions, the upper 95% confidence limit corresponds to approximately 42% of the lifelong genetic effect'"],
- ["Relation of 42% to the LDL share","'at or below the LDL-based share'","'close to the LDL-based share of 0.41 and below 0.51' (0.42 is above 0.41)"],
+ ["42% wording","'allows at most about 42%'","'The model-dependent upper 95% confidence limit was approximately 42% of the lifelong genetic effect'"],
+ ["Relation of 42% to the LDL share","'at or below the LDL-based share'","'just above the LDL-based share of 0.41 and below 0.51' (0.42 is above 0.41)"],
  ["NLA abstract","332 words, four headings, no ORs","{} words with title; five headings; ORs, 68 variants, n=273,896, post hoc disclosure, code URL".format(NL['total_with_title'])],
  ["ESC abstract","2,861 characters","{:,} characters; {} lines at 86 characters per line, {} at 75".format(ES['body_chars_with_headings'],ES['lines_at_86'],ES['lines_at_75'])],
  ["Code availability","On request",REPO],
@@ -132,7 +137,10 @@ rows=[["Number tracing (94_verify_numbers_v4.py): every number printed in the le
  ["Independent Monte Carlo recomputation of the primary, LD-aware, MR-PRESSO-corrected, three first-event-bound and leave-one-out predictions, fraction bounds and P values","Agreed with the pipeline outputs to the printed precision (HR, 95% interval, P, power, fraction bound; code/independent_recompute/indep_pred.py)"],
  ["NEJM Evidence numbers in the letter (on-treatment HR 0.98, 0.85-1.12; total primary events rate ratio 1.00, 0.87-1.14)","Checked against the NEJM Evidence full text (Results and Table 2)"],
  ["Design HR 0.805 (0.90 in year 1, 0.764 after)","Checked against the NEJM paper and the protocol (statistical section)"],
- ["Numbers ledger",f"{nled} entries; all 130 v3 entries unchanged"],
+ ["Numbers ledger",f"{nled} entries"],
+ ["Independent validation with R packages (MendelianRandomization 0.10.0, TwoSampleMR 0.7.14, MRPRESSO 1.0; Independent_validation_report)",(lambda v: f"{v['n']} estimates compared: {v['agree']} agree within tolerance, {v['explained']} explained (bootstrap SEs, one duplicated-rsID variant in the r2<0.1 sets, an SE convention), {v['disagree']} unexplained")(json.load(open(B+"valid/out/validation_summary.json")))],
+ ["Coronary-stroke correlation sensitivity (63_v5_covariance.py)","Correlation 0.108 (cross-trait LDSC): primary, lifelong and LDL-based predictions, intervals and share changed by no more than 0.001, their P values by no more than 0.0003; LDL-based comparison P 0.027 to 0.028"],
+ ["References, data URLs, repository access and venue rules (Administrative_verification_report)","20 of 20 DOIs match Crossref; all data URLs, GWAS Catalog accessions and trial registrations resolve; repository public with tags v1.0 and v1.1 visible"],
  ["Clean rerun with the run_on_mac kit (fresh environment, bundled extracts)","; ".join(kitres) if kitres else "not run"],
  ["Provenance of bundled extracts against the raw public files (verify_extracts.py)","; ".join(l for l in prov if l.startswith(("PASS","FAIL","PROVENANCE"))) if prov else "pending at packaging time"],
  ["Word and character counts",f"Letter: text with headings {CL['words_with_headings']} ({CL['words']} without), legend {CL['legend_words']}, Article Information {CL['article_information_words']}; total {CL['total_words']} of 800 (without Article Information {CL['text_plus_legend']}); NLA {NL['total_with_title']} words with title; ESC {ES['body_chars_with_headings']:,} characters, {ES['lines_at_86']}-{ES['lines_at_75']} estimated lines; extended letter {EXT['words']} words"]]
@@ -150,13 +158,13 @@ para(d,"Paste into the journal's AI disclosure field. It follows the AHA AI guid
 for a,b in AIF: para(d,b,bold_lead=a+": ")
 out=V4+"AI_disclosure_for_submission_form.docx"; d.save(out); set_props(out); to_pdf(out)
 README=f"""Lp(a)HORIZON Mendelian randomization: complete package (v4)
-Ali Mirza, B.S. - prepared December 13, 2026 (ET). Nothing has been submitted, posted or pushed.
+Ali Mirza, B.S. - prepared December 13, 2026 (ET). Nothing has been submitted or posted; the code repository is public (tag v1.2).
 
 LOOK OVER FIRST
   1. A_Lpa_letter/05_Explainer_and_defense/Response_to_critical_review_Lpa (.pdf): what changed for each critique point.
   2. A_Lpa_letter/01_Submission_letter/Research_letter_CircGenomPrecisMed_LpaHORIZON_MR_v4 (.pdf): the letter ({CL['total_words']} words counting text, legend and Article Information; limit 800; 5 references; 1 figure). AI_disclosure_for_submission_form (.txt, .docx, .pdf) in the same folder is the text for the journal's submission form.
   3. A_Lpa_letter/02_NLA_abstract and 03_ESC_abstract: {NL['total_with_title']} words (limit 400) and {ES['body_chars_with_headings']:,} characters (limit 3,000 characters / 35 lines).
-  4. A_Lpa_letter/05_Explainer_and_defense/LpaHORIZON_explainer_and_defense_guide (.pdf): plain-English walk-through and 28 reviewer questions with answers.
+  4. A_Lpa_letter/05_Explainer_and_defense/LpaHORIZON_explainer_and_defense_guide (.pdf): plain-English walk-through and 31 reviewer questions with answers.
 
 A_Lpa_letter/
   01_Submission_letter/      Research letter for Circulation: Genomic and Precision Medicine (.docx, .pdf) and Figure 1 (PNG, PDF, SVG).
@@ -164,8 +172,8 @@ A_Lpa_letter/
   03_ESC_abstract/           ESC Congress 2027 abstract; backup only if the NLA abstract is not accepted (.docx, .pdf).
   04_Technical_report/       Technical report (NOT submitted with the letter; the journal allows no supplement): Methods S1-S14, Tables S1-S16, Figures S1-S5 (.docx, .pdf); published in the repository as docs/technical_report.pdf; figures/ holds every figure.
   05_Explainer_and_defense/  Explainer and defense guide; Response to the critical review (.docx, .pdf each).
-  06_Code_and_rerun_kit/     run_on_mac/ (run: bash run_all.sh; instructions in README_for_Ali.txt) and public_repo/ (ready for {REPO}; not pushed).
-  07_Verification/           Verification report (.docx, .pdf); numbers_ledger.csv (every reported number and its source); counts.json.
+  06_Code_and_rerun_kit/     run_on_mac/ (run: bash run_all.sh; instructions in README_for_Ali.txt) and public_repo/ (published at {REPO}, tag v1.2).
+  07_Verification/           Verification report, independent validation report, administrative verification report and AUDIT_LOG (.docx, .pdf each); numbers_ledger.csv (every reported number and its source); counts.json.
   99_Internal_only/          Internal working documents; nothing in this folder is for submission: INTERNAL_ONLY_Extended_letter_not_for_submission,
                              project plan v1.4 (deadlines, heads-ups, choices to look over) and What_changed_in_v4 (.docx, .pdf each).
 
@@ -192,7 +200,7 @@ put("02_NLA_abstract",["NLA2027_abstract_LpaHORIZON_MR"]); put("03_ESC_abstract"
 put("04_Technical_report",["Technical_report_LpaHORIZON_MR"]); shutil.copytree(V4+"figures",A+"04_Technical_report/figures")
 put("05_Explainer_and_defense",["LpaHORIZON_explainer_and_defense_guide","Response_to_critical_review_Lpa"])
 os.makedirs(A+"06_Code_and_rerun_kit"); shutil.copytree(K,A+"06_Code_and_rerun_kit/run_on_mac"); shutil.copytree(PR,A+"06_Code_and_rerun_kit/public_repo")
-put("07_Verification",["Verification_report_LpaHORIZON_MR_v4"]); shutil.copy2(V4+"numbers_ledger.csv",A+"07_Verification/"); shutil.copy2(V4+"counts.json",A+"07_Verification/")
+put("07_Verification",["Verification_report_LpaHORIZON_MR_v4","Independent_validation_report_LpaHORIZON_MR","Administrative_verification_report_LpaHORIZON_MR","AUDIT_LOG_LpaHORIZON_MR"]); shutil.copy2(V4+"numbers_ledger.csv",A+"07_Verification/"); shutil.copy2(V4+"counts.json",A+"07_Verification/")
 put("99_Internal_only",["INTERNAL_ONLY_Extended_letter_not_for_submission","LpaHORIZON_MR_project_plan_v1.4","What_changed_in_v4"])
 for root,_,files in os.walk(A):
     for f in files:

@@ -3,7 +3,7 @@ import os, shutil, glob, gzip, csv, hashlib
 B="/workspace/lpa-horizon/v4build/"; K=B+"kit/run_on_mac/"
 shutil.rmtree(B+"kit",ignore_errors=True); os.makedirs(K+"code/analysis"); os.makedirs(K+"code/v3work"); os.makedirs(K+"data/ld"); os.makedirs(K+"expected")
 AN=["02_mr.py","10_prepare_mvmr.py","20_mr_locked.py","21_mvmr.py","22_translate_locked.py"]
-VW=["50_v3_analyses.py","51_v3_new.py","52_ceiling.py","53_more.py","54_ldl_rho.py","60_v3_extras.py","61_v4_mr_endpoint.py","62_v4_instrument_flow.py","93_ledger_v4.py"]
+VW=["50_v3_analyses.py","51_v3_new.py","52_ceiling.py","53_more.py","54_ldl_rho.py","60_v3_extras.py","61_v4_mr_endpoint.py","62_v4_instrument_flow.py","63_v5_covariance.py","93_ledger_v4.py"]
 def port(src,dst):
     s=open(src).read().replace("/workspace/lpa-horizon/v4build/","__ROOT__/")
     assert "/workspace/" not in s, src
@@ -28,6 +28,7 @@ for fn,col in [("gigastroke_IS_EUR_GCST90104540.h.tsv.gz","rsid"),("megastroke_A
         for line in a:
             if line.rstrip("\n").split("\t")[i] in ex: z.write(line); n+=1
     print(fn,"rows kept",n)
+shutil.copy2(B+"v3work/locked/chd_stroke_error_correlation.json",K+"data/chd_stroke_error_correlation.json")
 shutil.copy2(B+"v3/numbers_ledger.csv",K+"expected/numbers_ledger.csv")
 # checksums of the uncompressed extracts
 with open(K+"data/SHA256SUMS.txt","w") as o:
