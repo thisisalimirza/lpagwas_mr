@@ -41,18 +41,16 @@ ax.set_title("A   Observed result and genetic predictions",loc="left",fontweight
 # ---------------- Panel B ----------------
 ax=fig.add_subplot(gs[1])
 cv=pd.read_csv(L+"reversibility_curve.tsv",sep="\t")
-fhi=REV["rho_hi"]; f0=REV["ldl_rule_fraction"]; fd=EX["design_fraction_primary"]
+fhi=REV["rho_hi"]; f0=REV["ldl_rule_fraction"]
 ax.axvspan(fhi,1.0,color="#F4D6C4",alpha=0.55,lw=0,zorder=0)
 ax.axhspan(0.90,1.15,color="#D9D9D9",alpha=0.65,lw=0,zorder=0)
 ax.axhline(1.02,color="black",lw=1.2)
 ax.fill_between(cv.fraction,cv.lo,cv.hi,color=BLUE,alpha=0.22,lw=0)
 ax.plot(cv.fraction,cv.med,color=BLUE,lw=2.4)
 ax.axvline(f0,color=GREEN,lw=1.5,ls=(0,(5,3)))
-ax.axvline(fd,color=VERM,lw=1.5,ls=(0,(2,2)))
 ax.axhline(1.0,color=GREY,lw=0.6,ls=":")
 
 ax.text(f0-0.012,0.735,f"LDL-based\nscaling: {f0*100:.0f}%",color="#007A5A",fontsize=9,ha="right",va="bottom")
-ax.text(fd-0.025,1.147,f"Power-\ncalculation\nassumption:\n{fd*100:.0f}%",color=VERM,fontsize=9,ha="right",va="top")
 
 ax.set_xlim(0,1); ax.set_ylim(0.72,1.17)
 ax.set_xticks([0,0.2,0.4,0.6,0.8,1.0]); ax.set_xticklabels(["0%\n(none)","20%","40%","60%","80%","100%\n(all)"])

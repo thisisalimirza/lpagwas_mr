@@ -125,7 +125,7 @@ table(d,["Item","v3","v4"],[
  ["Code availability","On request",REPO],
  ["Ethics statement","Technical report only","Letter Article Information and technical report"],
  ["New analyses","None","MR-PRESSO; LD-aware IVW on all 68 variants; leave-one-out effect on the prediction; first-event endpoint-weight bounds; instrument flow"],
- ["Figure 1 labels","'Trial design assumption'; 'Shares excluded by the trial result'","'Power-calculation assumption'; 'Shares above the upper 95% limit of the estimated share (42%; primary assumptions)'"],
+ ["Figure 1 labels","'Trial design assumption'; 'Shares excluded by the trial result'","'Power-calculation assumption'; 'Shares above the upper 95% limit of the estimated share (42%; primary assumptions)'; panel B has no design-share line"],
  ["Rerun kit","Rerun script on the analysis computer only","run_on_mac/ with bash run_all.sh and PASS/FAIL against the ledger"]],widths=[1.6,2.4,2.9],size=8.5)
 out=V4+"What_changed_in_v4.docx"; d.save(out); set_props(out); to_pdf(out)
 d=new_doc(10.5); p=para(d,"Verification report: Lp(a)HORIZON MR v4",size=14); p.runs[0].bold=True
@@ -162,12 +162,12 @@ Ali Mirza, B.S. - prepared December 13, 2026 (ET). Nothing has been submitted or
 
 LOOK OVER FIRST
   1. A_Lpa_letter/05_Explainer_and_defense/Response_to_critical_review_Lpa (.pdf): what changed for each critique point.
-  2. A_Lpa_letter/01_Submission_letter/Research_letter_CircGenomPrecisMed_LpaHORIZON_MR_v4 (.pdf): the letter ({CL['total_words']} words counting text, legend and Article Information; limit 800; 5 references; 1 figure). AI_disclosure_for_submission_form (.txt, .docx, .pdf) in the same folder is the text for the journal's submission form.
+  2. A_Lpa_letter/01_Submission_letter/Research_letter_CircGenomPrecisMed_LpaHORIZON_MR_v4 (.pdf): the letter ({CL['total_words']} words counting text, legend and Article Information; limit 800; 5 references; 1 figure). AI_disclosure_for_submission_form (.txt, .docx, .pdf) in the same folder is the text for the journal's submission form. Overlap_statement is the separate overlap explanation the AHA Prior Publication Policy requires; upload it with the NLA abstract and the forecast registration (Overlap_attachments/).
   3. A_Lpa_letter/02_NLA_abstract and 03_ESC_abstract: {NL['total_with_title']} words (limit 400) and {ES['body_chars_with_headings']:,} characters (limit 3,000 characters / 35 lines).
   4. A_Lpa_letter/05_Explainer_and_defense/LpaHORIZON_explainer_and_defense_guide (.pdf): plain-English walk-through and 31 reviewer questions with answers.
 
 A_Lpa_letter/
-  01_Submission_letter/      Research letter for Circulation: Genomic and Precision Medicine (.docx, .pdf) and Figure 1 (PNG, PDF, SVG).
+  01_Submission_letter/      Research letter for Circulation: Genomic and Precision Medicine (.docx, .pdf) and Figure 1 (PNG, PDF, SVG); Overlap_statement (.docx, .pdf) with its two attachments in Overlap_attachments/.
   02_NLA_abstract/           NLA Scientific Sessions 2027 abstract (.docx, .pdf).
   03_ESC_abstract/           ESC Congress 2027 abstract; backup only if the NLA abstract is not accepted (.docx, .pdf).
   04_Technical_report/       Technical report (NOT submitted with the letter; the journal allows no supplement): Methods S1-S14, Tables S1-S16, Figures S1-S5 (.docx, .pdf); published in the repository as docs/technical_report.pdf; figures/ holds every figure.
@@ -193,7 +193,11 @@ def put(sub,names):
     for n in names:
         for ext in [".docx",".pdf"]:
             assert os.path.exists(V4+n+ext),n+ext; shutil.copy2(V4+n+ext,A+sub+"/")
-put("01_Submission_letter",["Research_letter_CircGenomPrecisMed_LpaHORIZON_MR_v4","AI_disclosure_for_submission_form"])
+put("01_Submission_letter",["Research_letter_CircGenomPrecisMed_LpaHORIZON_MR_v4","AI_disclosure_for_submission_form","Overlap_statement_CircGenomPrecisMed_LpaHORIZON_MR"])
+os.makedirs(A+"01_Submission_letter/Overlap_attachments",exist_ok=True)
+for _e in [".pdf",".docx"]:
+    shutil.copy2(V4+"NLA2027_abstract_LpaHORIZON_MR"+_e,A+"01_Submission_letter/Overlap_attachments/")
+    shutil.copy2("/workspace/lpa-horizon/forecast_v3/B_Forecast_registration/01_Registration_document/Forecast_registration_OCEANa_ACCLAIM"+_e,A+"01_Submission_letter/Overlap_attachments/")
 shutil.copy2(V4+"AI_disclosure_for_submission_form.txt",A+"01_Submission_letter/")
 for e in ["png","pdf","svg"]: shutil.copy2(V4+"figures/Figure1_main_readable."+e,A+"01_Submission_letter/Figure1."+e)
 put("02_NLA_abstract",["NLA2027_abstract_LpaHORIZON_MR"]); put("03_ESC_abstract",["ESC2027_abstract_LpaHORIZON_MR"])

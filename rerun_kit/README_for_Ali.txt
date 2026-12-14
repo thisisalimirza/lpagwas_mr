@@ -2,7 +2,7 @@ Lp(a)HORIZON MR: rerun kit (plain-English instructions)
 
 What this does
   One command rebuilds the Python environment, reruns every analysis behind the letter, abstracts and supplement, and checks
-  each of the 148 numbers in the numbers ledger. The last line says RESULT: PASS (everything matched) or RESULT: FAIL
+  each of the 153 numbers in the numbers ledger. The last line says RESULT: PASS (everything matched) or RESULT: FAIL
   (it lists each number that did not match).
 
 What you need (one time)
@@ -39,4 +39,4 @@ What is in this folder
 Notes
   No individual-level data are used or included. Numbers may differ from the ledger only in the last printed decimal
   (counted separately as "within last-digit rounding"); anything else is reported as FAIL.
-  The run was tested on the analysis computer on December 13, 2026 (ET): 148 of 148 numbers matched exactly.
+  The run was tested on the analysis computer on December 13, 2026 (ET): 153 of 153 numbers matched exactly.
