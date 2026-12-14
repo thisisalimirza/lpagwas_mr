@@ -121,13 +121,13 @@ Component weight: CV death,0.2226,v3work/locked/v3_more_results.json
 "Prediction with own rho: Distance pruning 1000 kb (no LD reference), CTT 2010 major vascular events, RR 0.78 (0.76-0.80) per mmol/L",rho 0.544; HR 0.874 (0.823-0.909); P=0.0220,v3work/locked/ldl_rho_own_predictions.tsv
 Scenario projection OCEAN(a)-Outcomes (olpasiran): LDL rule (rho=0.41),0.796 (0.712-0.853); power 0.853,analysis/locked/forecasts.tsv
 Scenario projection OCEAN(a)-Outcomes (olpasiran): Half of LDL rule (rho=0.20),0.892 (0.844-0.924); power 0.325,analysis/locked/forecasts.tsv
-Scenario projection OCEAN(a)-Outcomes (olpasiran): No short-term effect (rho=0),1.000 (1.000-1.000); power 0.025,analysis/locked/forecasts.tsv
-Scenario projection OCEAN(a)-Outcomes (olpasiran): Cumulative exposure,0.982 (0.978-0.986); power 0.042,analysis/locked/forecasts.tsv
+Scenario projection OCEAN(a)-Outcomes (olpasiran): No short-term effect (rho=0),1.000 (1.000-1.000); power 0.050,analysis/locked/forecasts.tsv
+Scenario projection OCEAN(a)-Outcomes (olpasiran): Cumulative exposure,0.982 (0.978-0.986); power 0.057,analysis/locked/forecasts.tsv
 Scenario projection OCEAN(a)-Outcomes (olpasiran): Lifelong (no scaling),0.573 (0.507-0.647); power 1.000,analysis/locked/forecasts.tsv
 Scenario projection ACCLAIM-Lp(a) (lepodisiran): LDL rule (rho=0.41),0.862 (0.803-0.900); power 0.677,analysis/locked/forecasts.tsv
 Scenario projection ACCLAIM-Lp(a) (lepodisiran): Half of LDL rule (rho=0.20),0.928 (0.896-0.949); power 0.227,analysis/locked/forecasts.tsv
-Scenario projection ACCLAIM-Lp(a) (lepodisiran): No short-term effect (rho=0),1.000 (1.000-1.000); power 0.025,analysis/locked/forecasts.tsv
-Scenario projection ACCLAIM-Lp(a) (lepodisiran): Cumulative exposure,0.990 (0.988-0.992); power 0.036,analysis/locked/forecasts.tsv
+Scenario projection ACCLAIM-Lp(a) (lepodisiran): No short-term effect (rho=0),1.000 (1.000-1.000); power 0.050,analysis/locked/forecasts.tsv
+Scenario projection ACCLAIM-Lp(a) (lepodisiran): Cumulative exposure,0.989 (0.987-0.992); power 0.053,analysis/locked/forecasts.tsv
 Scenario projection ACCLAIM-Lp(a) (lepodisiran): Lifelong (no scaling),0.695 (0.646-0.748); power 1.000,analysis/locked/forecasts.tsv
 Power-calculation assumption (NEJM Statistical Analysis),"HR 0.90 first 12 months, 0.764 thereafter; overall 0.805; 993 events, 88% power, one-sided alpha 0.0245",refs/nejm_main.txt
 NEJM Evidence on-treatment HR,380 (9.1%) vs 434 (10.4%); 0.98 (0.85-1.12),refs/nejmevid_main.txt

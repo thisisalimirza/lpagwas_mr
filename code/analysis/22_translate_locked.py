@@ -120,12 +120,12 @@ REV=dict(lifelong_pred_HR=float(np.exp(Lmed)),lifelong_lo=float(np.exp(np.percen
     delta_needed_HR080_full_adherence=float(need80),weights=W,component_events=comp,f_exposure=float(f_exp),k_timelost=float(kexp),
     expo={k:float(v) for k,v in EXPO.items()},trial_SE=float(SE_T),mde80=float(np.exp(-(1.96+0.84)*SE_T)))
 # ---------- forecasts ----------
-def forecast(name,base,red,f_adh,T,events,endpoint,age=62.0,obs_se=None):
+def forecast(name,base,red,f_adh,T,events,endpoint,age=60.0,obs_se=None):
     delta=base*red*f_adh; se=2/np.sqrt(events); out=[]
     for mlabel,r in [("LDL rule (rho=0.41)",R0),("Half of LDL rule (rho=0.20)",R0/2),("No short-term effect (rho=0)",np.zeros(N)),("Cumulative exposure",ratio("Cumulative exposure",T,age)),("Lifelong (no scaling)",np.ones(N))]:
         if endpoint=="coronary": ln=-(dC*delta*r)
         else: ln=mace_ln(dC,dS,delta,r)
-        med=np.median(ln); pw=stats.norm.cdf(-med/se-1.96)
+        med=np.median(ln); pw=stats.norm.cdf(-med/se-1.96)+(1-stats.norm.cdf(-med/se+1.96))
         out.append(dict(trial=name,model=mlabel,delta_nmol=delta,events=events,pred_HR=np.exp(med),lo=np.exp(np.percentile(ln,2.5)),hi=np.exp(np.percentile(ln,97.5)),
                         power=pw,P_true_HR_lt_090=float(np.mean(np.exp(ln)<0.90))))
     return out
@@ -138,12 +138,12 @@ FCd=pd.DataFrame(FC); FCd.to_csv(L+"forecasts.tsv",sep="\t",index=False)
 fs=[]
 for nm,base0,red,T0,ev0,ep in [("OCEAN(a)-Outcomes",290,0.95,4.0,ev_o,"coronary"),("ACCLAIM-Lp(a)",250,0.94,3.5,ev_a,"mace")]:
     for mname in ["LDL rule (rho=0.41)","Cumulative exposure"]:
-        rr=R0 if mname.startswith("LDL") else ratio("Cumulative exposure",T0,62.0)
+        rr=R0 if mname.startswith("LDL") else ratio("Cumulative exposure",T0,60.0)
         for base in [base0-40,base0,base0+40]:
             for ev in [ev0*0.75,ev0,ev0*1.25]:
                 for fa in [0.75,0.90,1.00]:
                     d_=base*red*fa; ln=-(dC*d_*rr) if ep=="coronary" else mace_ln(dC,dS,d_,rr)
-                    fs.append(dict(trial=nm,model=mname,baseline=base,events=round(ev),adherence=fa,pred_HR=np.exp(np.median(ln)),power=stats.norm.cdf(-np.median(ln)/(2/np.sqrt(ev))-1.96)))
+                    fs.append(dict(trial=nm,model=mname,baseline=base,events=round(ev),adherence=fa,pred_HR=np.exp(np.median(ln)),power=stats.norm.cdf(-np.median(ln)/(2/np.sqrt(ev))-1.96)+(1-stats.norm.cdf(-np.median(ln)/(2/np.sqrt(ev))+1.96))))
 pd.DataFrame(fs).to_csv(L+"forecast_sensitivity.tsv",sep="\t",index=False)
 REV["forecast_events"]={"OCEAN":ev_o,"ACCLAIM":ev_a}
 json.dump(REV,open(L+"reversibility.json","w"),indent=1,default=float)

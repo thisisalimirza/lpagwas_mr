@@ -22,7 +22,7 @@ def set_props(path):
 def to_pdf(path):
     subprocess.run(["soffice","--headless","--convert-to","pdf","--outdir",os.path.dirname(path),path],capture_output=True,timeout=180)
 import subprocess
-AI_STATEMENT=("Use of artificial intelligence: An AI assistant (Grok Bot) was used to write and run the analysis code, check the statistics and draft the text. "
+AI_STATEMENT=("Use of artificial intelligence: An AI assistant (Claude Opus 5.5) was used to write and run the analysis code, check the statistics and draft the text. "
  "The author reviewed the code, outputs and text and takes full responsibility for the content. The AI assistant does not meet authorship criteria and is not an author.")
 TITLE="Genetically Predicted Versus Observed Effects of Pelacarsen on Cardiovascular Events in Lp(a)HORIZON: A Mendelian Randomization Analysis"
 P_DES=float(DES.iloc[0].p_vs_design); P_DES90=float(DES.iloc[1].p_vs_design)

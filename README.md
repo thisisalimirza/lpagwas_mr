@@ -21,7 +21,6 @@ Lp(a)HORIZON hazard ratio and compared with the published trial result. Only pub
 - `rerun_kit/` one-command rerun (`bash run_all.sh`) that compares every ledger number. `rerun_kit/data/` holds small row subsets of the public summary statistics (only the rows the analysis reads; see `DATA_TERMS.md`);
   `SHA256SUMS_of_extracts.txt` gives their checksums, and `verify_extracts.py` checks them row by row against the raw downloads.
 - `docs/technical_report.pdf` (and .docx): sensitivity analyses, Methods S1-S14, Tables S1-S16 and Figures S1-S5, cited by the research letter.
-- `forecast_registration/` code snapshot and SHA-256 hash for the scenario projections.
 
 Scripts use absolute paths under `/workspace/lpa-horizon/v4build/`; the rerun kit substitutes its own path automatically.
 Requirements: Python 3.11+ with numpy 2.5.5, pandas 3.1.2, scipy 1.18.1 (python-docx and LibreOffice only for the document
@@ -43,7 +42,7 @@ See DATA_TERMS.md. We want to acknowledge the participants and investigators of 
 Public, de-identified summary statistics only; no individual-level data; no institutional review board review required.
 
 ## Use of artificial intelligence
-An AI assistant (Grok Bot) was used to write and run the analysis code, check the statistics and draft the text. The author reviewed the code, outputs and text and takes full responsibility for the content. The AI assistant does not meet authorship criteria and is not an author.
+An AI assistant (Claude Opus 5.5) was used to write and run the analysis code, check the statistics and draft the text. The author reviewed the code, outputs and text and takes full responsibility for the content. The AI assistant does not meet authorship criteria and is not an author.
 
 ## License
 Code: MIT (see LICENSE). Derived tables and figures: CC BY 4.0.

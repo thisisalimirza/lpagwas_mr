@@ -21,7 +21,7 @@ para(d,"Ali Mirza, B.S.",space_after=0); para(d,"University of Connecticut Schoo
 para(d,"Submission: National Lipid Association Scientific Sessions 2027 (Nashville, June 17–20, 2027); original research; category: lipoprotein(a) / genetics.",size=9,italic=True)
 for h,t in nla: para(d,t,bold_lead=h+": ")
 para(d,f"Word count: {nla_count['body_with_headings']} words including section headings ({nla_count['body_only']} without headings); title {nla_count['title']} words; total with title {nla_count['total_with_title']} (limit 400).",size=9,italic=True)
-para(d,"Submission notes (not part of the abstract): generic drug names only; AI use must be disclosed on the form (analysis code and drafting were AI-assisted); financial disclosures: none; no co-authors listed (decision on adding Dr. Juyong Lee is pending); not an encore; the presenting author must register in person by March 12, 2027.",size=9,italic=True)
+para(d,"Submission notes (not part of the abstract): generic drug names only; AI use must be disclosed on the form (analysis code and drafting were AI-assisted); financial disclosures: none; no co-authors listed; co-authors, if any, to be confirmed before submission; not an encore; the presenting author must register in person by March 12, 2027.",size=9,italic=True)
 out=V3+"NLA2027_abstract_LpaHORIZON_MR.docx"; d.save(out); set_props(out); to_pdf(out)
 
 esc_title="Genetically predicted versus observed effect of lipoprotein(a) lowering with pelacarsen on cardiovascular events: a mendelian randomization analysis of an outcome trial"

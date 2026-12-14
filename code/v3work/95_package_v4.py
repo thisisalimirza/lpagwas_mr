@@ -14,7 +14,7 @@ prov=open("/tmp/kit_verify.log").read().strip().splitlines() if os.path.exists("
 shutil.rmtree(PR,ignore_errors=True); os.makedirs(PR+"code/analysis"); os.makedirs(PR+"code/v3work"); os.makedirs(PR+"tables/v3_out"); os.makedirs(PR+"rerun_kit")
 for f in ["02_mr.py","10_prepare_mvmr.py","20_mr_locked.py","21_mvmr.py","22_translate_locked.py","docs_common.py"]: shutil.copy2(B+"analysis/"+f,PR+"code/analysis/")
 pub=["50_v3_analyses.py","51_v3_new.py","52_ceiling.py","53_more.py","54_ldl_rho.py","60_v3_extras.py","61_v4_mr_endpoint.py","62_v4_instrument_flow.py","70_fig_main.py","71_figs_supp.py",
- "80_letter_v4.py","82_supplement_v4.py","82b_methods.py","82b_tables.py","82c_methods_v4.py","82c_tables_v4.py","83_abstracts_v4.py","87_registration_v3.py","88_followup_v3.py",
+ "80_letter_v4.py","82_supplement_v4.py","82b_methods.py","82b_tables.py","82c_methods_v4.py","82c_tables_v4.py","83_abstracts_v4.py",
  "90_audit_tables.py","91_audit_s2.py","92_audit_s2b.py","93_ledger_v4.py","94_verify_numbers_v4.py","96_audit_v4_tables.py","97_compare_independent.py","95_package_v4.py","v3_common.py","extract_ldl_rsid.py","ldl_minor.py","tile_pages.py"]
 for f in pub:
     if os.path.exists(B+"v3work/"+f): shutil.copy2(B+"v3work/"+f,PR+"code/v3work/")
@@ -33,9 +33,6 @@ K=B+"kit/run_on_mac/"
 for f in ["run_all.sh","requirements.txt","unpack.py","compare_ledger.py","verify_extracts.py","README_for_Ali.txt"]: shutil.copy2(K+f,PR+"rerun_kit/")
 shutil.copytree(K+"code",PR+"rerun_kit/code"); shutil.copytree(K+"data",PR+"rerun_kit/data"); os.makedirs(PR+"rerun_kit/expected"); shutil.copy2(K+"expected/numbers_ledger.csv",PR+"rerun_kit/expected/")
 shutil.copy2(K+"data/SHA256SUMS.txt",PR+"rerun_kit/SHA256SUMS_of_extracts.txt")
-os.makedirs(PR+"forecast_registration")
-for f in ["Forecast_registration_code_snapshot.zip","code_snapshot_sha256.txt"]:
-    if os.path.exists(V4+"forecast_registration/"+f): shutil.copy2(V4+"forecast_registration/"+f,PR+"forecast_registration/")
 shutil.copy2(V4+"numbers_ledger.csv",PR+"numbers_ledger.csv")
 open(PR+"LICENSE","w").write("""MIT License
 
@@ -73,7 +70,6 @@ Lp(a)HORIZON hazard ratio and compared with the published trial result. Only pub
 - §rerun_kit/§ one-command rerun (§bash run_all.sh§) that compares every ledger number. §rerun_kit/data/§ holds small row subsets of the public summary statistics (only the rows the analysis reads; see §DATA_TERMS.md§);
   §SHA256SUMS_of_extracts.txt§ gives their checksums, and §verify_extracts.py§ checks them row by row against the raw downloads.
 - §docs/technical_report.pdf§ (and .docx): sensitivity analyses, Methods S1-S14, Tables S1-S16 and Figures S1-S5, cited by the research letter.
-- §forecast_registration/§ code snapshot and SHA-256 hash for the scenario projections.
 
 Scripts use absolute paths under §/workspace/lpa-horizon/v4build/§; the rerun kit substitutes its own path automatically.
 Requirements: Python 3.11+ with numpy 2.5.5, pandas 3.1.2, scipy 1.18.1 (python-docx and LibreOffice only for the document
@@ -143,7 +139,7 @@ rows=[["Number tracing (94_verify_numbers_v4.py): every number printed in the le
 table(d,["Check","Result"],rows,widths=[3.6,3.2],size=8.5)
 out=V4+"Verification_report_LpaHORIZON_MR_v4.docx"; d.save(out); set_props(out); to_pdf(out)
 AIF=[("Journal","Circulation: Genomic and Precision Medicine, Research Letter."),
- ("AI tool","Grok Bot, an AI assistant."),
+ ("AI tool","Claude Opus 5.5, an AI assistant."),
  ("How the tool was used","It wrote and ran the Python analysis code (Mendelian randomization, sensitivity analyses and simulations), produced the figure and tables, checked the statistics, and drafted the text of the manuscript and of the technical report."),
  ("AI-generated content in the manuscript","The analysis code and its outputs, the figure, and the first draft of the manuscript text."),
  ("Human oversight","The author reviewed all code, outputs and text, checked the numbers against the primary sources, edited the manuscript, and takes full responsibility for its content. The AI assistant does not meet authorship criteria and is not listed as an author."),
@@ -173,7 +169,7 @@ A_Lpa_letter/
   99_Internal_only/          Internal working documents; nothing in this folder is for submission: INTERNAL_ONLY_Extended_letter_not_for_submission,
                              project plan v1.4 (deadlines, heads-ups, choices to look over) and What_changed_in_v4 (.docx, .pdf each).
 
-The forecast registration (OCEAN(a)-Outcomes / ACCLAIM-Lp(a)) will be added to this ZIP in a later round.
+The forecast registration (OCEAN(a)-Outcomes / ACCLAIM-Lp(a)) is in the separate B_Forecast_registration folder of the combined ZIP.
 """
 open(V4+"README_LpaHORIZON_MR_v4.txt","w").write(README)
 d=new_doc(10.5)
