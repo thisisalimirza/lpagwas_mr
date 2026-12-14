@@ -62,7 +62,7 @@ def wc(o):
     elif isinstance(o,(int,float)): WL.add(str(o)); WL.add(f"{o:,}".replace(",",""))
 wc(C)
 import subprocess as _s
-docs={"letter":"Research_letter_CircGenomPrecisMed_LpaHORIZON_MR_v4.pdf","extended":"Research_letter_LpaHORIZON_MR_extended.pdf","NLA":"NLA2027_abstract_LpaHORIZON_MR.pdf","ESC":"ESC2027_abstract_LpaHORIZON_MR.pdf","supplement":"Technical_report_LpaHORIZON_MR.pdf","explainer":"LpaHORIZON_explainer_and_defense_guide.pdf","response":"Response_to_critical_review_Lpa.pdf"}
+docs={"letter":"Research_letter_CircGenomPrecisMed_LpaHORIZON_MR_v5.pdf","extended":"Research_letter_LpaHORIZON_MR_extended.pdf","NLA":"NLA2027_abstract_LpaHORIZON_MR.pdf","ESC":"ESC2027_abstract_LpaHORIZON_MR.pdf","supplement":"Technical_report_LpaHORIZON_MR.pdf","explainer":"LpaHORIZON_explainer_and_defense_guide.pdf","response":"Response_to_critical_review_Lpa.pdf"}
 _xt=subprocess.run(["pdftotext",B+"v3/Research_letter_LpaHORIZON_MR_extended.pdf","-"],capture_output=True,text=True).stdout; _i=_xt.index("figure legends): ")+len("figure legends): "); EXT_WC=int("".join(ch for ch in _xt[_i:_i+6] if ch.isdigit()))
 total=0; bad={}
 for k,f in docs.items():

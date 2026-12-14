@@ -9,7 +9,7 @@ def fnum(x,d=6):
 def sci(x): return "0" if x==0 else (f"{x:.1e}" if x<1e-3 else f"{x:.4f}")
 d=new_doc(10.5)
 p=para(d,"Independent Validation of the Mendelian Randomization Code",size=15); p.runs[0].bold=True
-para(d,"Genetically Predicted Versus Observed Effects of Pelacarsen on Cardiovascular Events in Lp(a)HORIZON: A Mendelian Randomization Analysis",size=12)
+para(d,TITLE,size=12)
 para(d,"Ali Mirza, B.S. — University of Connecticut School of Medicine, Farmington, CT, USA. December 13, 2026 (ET).",italic=True)
 d.add_heading("1. Result",level=1)
 nex=SM["n_exact"]; 

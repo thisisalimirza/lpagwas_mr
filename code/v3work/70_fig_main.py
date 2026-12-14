@@ -16,7 +16,7 @@ gs=fig.add_gridspec(1,2,width_ratios=[1.15,1.0],wspace=0.62)
 # ---------------- Panel A ----------------
 ax=fig.add_subplot(gs[0])
 rows=[("Observed trial result",1.02,0.90,1.15,"s","black","Lp(a)HORIZON (Cho et al., NEJM 2026);\n8,322 patients, median 4.7 years"),
-      (f"Genetic prediction, scaled to\ntrial duration ({REV['ldl_rule_fraction']*100:.0f}% of lifelong effect)",P[0],P[1],P[2],"D",BLUE,SRC.replace(": ",":\n")),
+      (f"Genetic prediction at the\n{REV['ldl_rule_fraction']*100:.0f}% reference share",P[0],P[1],P[2],"D",BLUE,SRC.replace(": ",":\n")),
       ("Power-calculation assumption",0.805,None,None,"v",VERM,"Overall HR assumed in the\ntrial's power calculation (NEJM)"),
       ("Genetic prediction,\nfull lifelong effect",LIFE[0],LIFE[1],LIFE[2],"o",GREY,SRC.replace(": ",":\n"))]
 n=len(rows)
@@ -50,7 +50,7 @@ ax.plot(cv.fraction,cv.med,color=BLUE,lw=2.4)
 ax.axvline(f0,color=GREEN,lw=1.5,ls=(0,(5,3)))
 ax.axhline(1.0,color=GREY,lw=0.6,ls=":")
 
-ax.text(f0-0.012,0.735,f"LDL-based\nscaling: {f0*100:.0f}%",color="#007A5A",fontsize=9,ha="right",va="bottom")
+ax.text(f0-0.012,0.735,f"LDL-based\nreference: {f0*100:.0f}%",color="#007A5A",fontsize=9,ha="right",va="bottom")
 
 ax.set_xlim(0,1); ax.set_ylim(0.72,1.17)
 ax.set_xticks([0,0.2,0.4,0.6,0.8,1.0]); ax.set_xticklabels(["0%\n(none)","20%","40%","60%","80%","100%\n(all)"])

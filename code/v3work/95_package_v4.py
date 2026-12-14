@@ -52,7 +52,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 The MIT License covers the code in this repository. Derived result tables and figures are released under CC BY 4.0. Row subsets of public summary statistics
 are included under their providers' terms; see DATA_TERMS.md.
 """)
-RM=f"""# lpagwas_mr: genetically predicted versus observed effects of pelacarsen in Lp(a)HORIZON
+RM=f"""# lpagwas_mr: share of the lifelong genetic effect of Lp(a) compatible with the Lp(a)HORIZON pelacarsen trial result
 
 Code and derived tables for the research letter *{TITLE}* (Ali Mirza, B.S., University of Connecticut School of Medicine).
 
@@ -106,30 +106,10 @@ for root,_,files in os.walk(PR):
     for f in files:
         p=os.path.join(root,f); assert os.path.getsize(p)<20_000_000, p
         assert not re.search(r"nejm_main|nejm_supp|nejmevid|protocol\.txt",f), p
-d=new_doc(10.5); p=para(d,"What changed in v4 (internal change log)",size=14); p.runs[0].bold=True
-para(d,"December 13, 2026 (ET). Internal document; not for submission.",italic=True)
-table(d,["Item","v3","v4"],[
- ["Primary results (all 130 v3 ledger numbers)","As in v3","Unchanged; 18 ledger entries added (148 total)"],
- ["Letter length","707 words of text (710 with headings) + 207-word legend","Journal limit is 800 words including every section: {} text with headings + {} legend + {} Article Information = {}".format(CL['words_with_headings'],CL['legend_words'],CL['article_information_words'],CL['total_words'])],
- ["Supplement","Supplemental material submitted with the letter","The journal allows no supplemental material for research letters: the sensitivity analyses and tables are a technical report in the public repository (docs/technical_report.pdf), cited in the code and data availability statement"],
- ["AI statement","Separate paragraph","Tool named in the Acknowledgments with a brief description of use and AI-generated content; one sentence in the Methods; form text in 01_Submission_letter (AHA AI guidance, June 2026)"],
- ["FinnGen acknowledgment","Paraphrased","Verbatim sentence required by FinnGen"],
- ["Discussion wording","'below the share estimated from the same outcome data'","'at the lower end of the share estimated from the same outcome data (0.40-0.67)' (0.42 lies inside that interval, so 'below' overstated it)"],
- ["Public repository","Code and tables only; data not redistributed","Data extracts included under provider terms (DATA_TERMS.md); independent recomputation code included"],
- ["Letter reference 3","Bycroft et al., UK Biobank resource (Nature 2018)","Nissen et al., NEJM Evidence extended analyses (2026); UK Biobank cited by URL"],
- ["0.805 wording","'Design assumption'","Overall HR assumed in the power calculation (0.90 year 1, 0.764 thereafter); comparison labelled post hoc"],
- ["42% wording","'allows at most about 42%'","'The model-dependent upper 95% confidence limit was approximately 42% of the lifelong genetic effect'"],
- ["Relation of 42% to the LDL share","'at or below the LDL-based share'","'just above the LDL-based share of 0.41 and below 0.51' (0.42 is above 0.41)"],
- ["NLA abstract","332 words, four headings, no ORs","{} words with title; five headings; ORs, 68 variants, n=273,896, post hoc disclosure, code URL".format(NL['total_with_title'])],
- ["ESC abstract","2,861 characters","{:,} characters; {} lines at 86 characters per line, {} at 75".format(ES['body_chars_with_headings'],ES['lines_at_86'],ES['lines_at_75'])],
- ["Code availability","On request",REPO],
- ["Ethics statement","Technical report only","Letter Article Information and technical report"],
- ["New analyses","None","MR-PRESSO; LD-aware IVW on all 68 variants; leave-one-out effect on the prediction; first-event endpoint-weight bounds; instrument flow"],
- ["Figure 1 labels","'Trial design assumption'; 'Shares excluded by the trial result'","'Power-calculation assumption'; 'Shares above the upper 95% limit of the estimated share (42%; primary assumptions)'; panel B has no design-share line"],
- ["Rerun kit","Rerun script on the analysis computer only","run_on_mac/ with bash run_all.sh and PASS/FAIL against the ledger"]],widths=[1.6,2.4,2.9],size=8.5)
-out=V4+"What_changed_in_v4.docx"; d.save(out); set_props(out); to_pdf(out)
+# What_changed_in_v4 is the change log of the previous letter version and is kept unchanged in the stage folder; the current changes are recorded in AUDIT_LOG section 5.
+
 d=new_doc(10.5); p=para(d,"Verification report: Lp(a)HORIZON MR v4",size=14); p.runs[0].bold=True
-para(d,"December 13, 2026 (ET).",italic=True)
+para(d,"December 14, 2026 (ET).",italic=True)
 rows=[["Number tracing (94_verify_numbers_v4.py): every number printed in the letter, extended letter, both abstracts, technical report, explainer and response traced to an analysis output, the ledger or a primary source",last(A94,"numbers checked")+"; "+last(A94,"untraced")],
  ["Technical report Table S8 cell audit (90_audit_tables.py)",last(A90,"mismatches")],["Technical report Table S7 audit (91_audit_s2.py)",last(A91,"mismatches")],["Technical report Table S2 audit (92_audit_s2b.py)",last(A92,"matched")+"; "+last(A92,"mismatches")],
  ["Technical report Tables S14-S16 independent recomputation (96_audit_v4_tables.py)",last(A96,"mismatches")],
@@ -144,8 +124,9 @@ rows=[["Number tracing (94_verify_numbers_v4.py): every number printed in the le
  ["Clean rerun with the run_on_mac kit (fresh environment, bundled extracts)","; ".join(kitres) if kitres else "not run"],
  ["Provenance of bundled extracts against the raw public files (verify_extracts.py)","; ".join(l for l in prov if l.startswith(("PASS","FAIL","PROVENANCE"))) if prov else "pending at packaging time"],
  ["Word and character counts",f"Letter: text with headings {CL['words_with_headings']} ({CL['words']} without), legend {CL['legend_words']}, Article Information {CL['article_information_words']}; total {CL['total_words']} of 800 (without Article Information {CL['text_plus_legend']}); NLA {NL['total_with_title']} words with title; ESC {ES['body_chars_with_headings']:,} characters, {ES['lines_at_86']}-{ES['lines_at_75']} estimated lines; extended letter {EXT['words']} words"]]
+rows+=[[a,b] for a,b in json.load(open(B+"valid/out/checks_reframe.json")) if not a.startswith("Number tracing")]
 table(d,["Check","Result"],rows,widths=[3.6,3.2],size=8.5)
-out=V4+"Verification_report_LpaHORIZON_MR_v4.docx"; d.save(out); set_props(out); to_pdf(out)
+out=V4+"Verification_report_LpaHORIZON_MR_v5.docx"; d.save(out); set_props(out); to_pdf(out)
 AIF=[("Journal","Circulation: Genomic and Precision Medicine, Research Letter."),
  ("AI tool","Claude Opus 5.5, an AI assistant."),
  ("How the tool was used","It wrote and ran the Python analysis code (Mendelian randomization, sensitivity analyses and simulations), produced the figure and tables, checked the statistics, and drafted the text of the manuscript and of the technical report."),
@@ -157,14 +138,14 @@ d=new_doc(11); p=para(d,"AI-use disclosure for the submission form",size=14); p.
 para(d,"Paste into the journal's AI disclosure field. It follows the AHA AI guidance: a brief description of how the tools were used and of the AI-generated content, with the tools listed in the Acknowledgments and, if involved in the research design or analysis, documented in the Methods.",italic=True,size=9.5)
 for a,b in AIF: para(d,b,bold_lead=a+": ")
 out=V4+"AI_disclosure_for_submission_form.docx"; d.save(out); set_props(out); to_pdf(out)
-README=f"""Lp(a)HORIZON Mendelian randomization: complete package (v4)
-Ali Mirza, B.S. - prepared December 13, 2026 (ET). Nothing has been submitted or posted; the code repository is public (tag v1.2).
+README=f"""Lp(a)HORIZON Mendelian randomization: complete package (letter v5)
+Ali Mirza, B.S. - prepared December 14, 2026 (ET). Nothing has been submitted or posted; the code repository is public (tag v1.2).
 
 LOOK OVER FIRST
   1. A_Lpa_letter/05_Explainer_and_defense/Response_to_critical_review_Lpa (.pdf): what changed for each critique point.
-  2. A_Lpa_letter/01_Submission_letter/Research_letter_CircGenomPrecisMed_LpaHORIZON_MR_v4 (.pdf): the letter ({CL['total_words']} words counting text, legend and Article Information; limit 800; 5 references; 1 figure). AI_disclosure_for_submission_form (.txt, .docx, .pdf) in the same folder is the text for the journal's submission form. Overlap_statement is the separate overlap explanation the AHA Prior Publication Policy requires; upload it with the NLA abstract and the forecast registration (Overlap_attachments/).
+  2. A_Lpa_letter/01_Submission_letter/Research_letter_CircGenomPrecisMed_LpaHORIZON_MR_v5 (.pdf): the letter ({CL['total_words']} words counting text, legend and Article Information; limit 800; 5 references; 1 figure). AI_disclosure_for_submission_form (.txt, .docx, .pdf) in the same folder is the text for the journal's submission form. Overlap_statement is the separate overlap explanation the AHA Prior Publication Policy requires; upload it with the NLA abstract and the forecast registration (Overlap_attachments/).
   3. A_Lpa_letter/02_NLA_abstract and 03_ESC_abstract: {NL['total_with_title']} words (limit 400) and {ES['body_chars_with_headings']:,} characters (limit 3,000 characters / 35 lines).
-  4. A_Lpa_letter/05_Explainer_and_defense/LpaHORIZON_explainer_and_defense_guide (.pdf): plain-English walk-through and 31 reviewer questions with answers.
+  4. A_Lpa_letter/05_Explainer_and_defense/LpaHORIZON_explainer_and_defense_guide (.pdf): plain-English walk-through and 33 reviewer questions with answers.
 
 A_Lpa_letter/
   01_Submission_letter/      Research letter for Circulation: Genomic and Precision Medicine (.docx, .pdf) and Figure 1 (PNG, PDF, SVG); Overlap_statement (.docx, .pdf) with its two attachments in Overlap_attachments/.
@@ -175,7 +156,7 @@ A_Lpa_letter/
   06_Code_and_rerun_kit/     run_on_mac/ (run: bash run_all.sh; instructions in README_for_Ali.txt) and public_repo/ (published at {REPO}, tag v1.2).
   07_Verification/           Verification report, independent validation report, administrative verification report and AUDIT_LOG (.docx, .pdf each); numbers_ledger.csv (every reported number and its source); counts.json.
   99_Internal_only/          Internal working documents; nothing in this folder is for submission: INTERNAL_ONLY_Extended_letter_not_for_submission,
-                             project plan v1.4 (deadlines, heads-ups, choices to look over) and What_changed_in_v4 (.docx, .pdf each).
+                             project plan v1.5 (deadlines, heads-ups, choices to look over) (.docx, .pdf each).
 
 The forecast registration (OCEAN(a)-Outcomes / ACCLAIM-Lp(a)) is in the separate B_Forecast_registration folder of the combined ZIP.
 """
@@ -193,7 +174,7 @@ def put(sub,names):
     for n in names:
         for ext in [".docx",".pdf"]:
             assert os.path.exists(V4+n+ext),n+ext; shutil.copy2(V4+n+ext,A+sub+"/")
-put("01_Submission_letter",["Research_letter_CircGenomPrecisMed_LpaHORIZON_MR_v4","AI_disclosure_for_submission_form","Overlap_statement_CircGenomPrecisMed_LpaHORIZON_MR"])
+put("01_Submission_letter",["Research_letter_CircGenomPrecisMed_LpaHORIZON_MR_v5","AI_disclosure_for_submission_form","Overlap_statement_CircGenomPrecisMed_LpaHORIZON_MR"])
 os.makedirs(A+"01_Submission_letter/Overlap_attachments",exist_ok=True)
 for _e in [".pdf",".docx"]:
     shutil.copy2(V4+"NLA2027_abstract_LpaHORIZON_MR"+_e,A+"01_Submission_letter/Overlap_attachments/")
@@ -204,8 +185,8 @@ put("02_NLA_abstract",["NLA2027_abstract_LpaHORIZON_MR"]); put("03_ESC_abstract"
 put("04_Technical_report",["Technical_report_LpaHORIZON_MR"]); shutil.copytree(V4+"figures",A+"04_Technical_report/figures")
 put("05_Explainer_and_defense",["LpaHORIZON_explainer_and_defense_guide","Response_to_critical_review_Lpa"])
 os.makedirs(A+"06_Code_and_rerun_kit"); shutil.copytree(K,A+"06_Code_and_rerun_kit/run_on_mac"); shutil.copytree(PR,A+"06_Code_and_rerun_kit/public_repo")
-put("07_Verification",["Verification_report_LpaHORIZON_MR_v4","Independent_validation_report_LpaHORIZON_MR","Administrative_verification_report_LpaHORIZON_MR","AUDIT_LOG_LpaHORIZON_MR"]); shutil.copy2(V4+"numbers_ledger.csv",A+"07_Verification/"); shutil.copy2(V4+"counts.json",A+"07_Verification/")
-put("99_Internal_only",["INTERNAL_ONLY_Extended_letter_not_for_submission","LpaHORIZON_MR_project_plan_v1.4","What_changed_in_v4"])
+put("07_Verification",["Verification_report_LpaHORIZON_MR_v5","Independent_validation_report_LpaHORIZON_MR","Administrative_verification_report_LpaHORIZON_MR","AUDIT_LOG_LpaHORIZON_MR"]); shutil.copy2(V4+"numbers_ledger.csv",A+"07_Verification/"); shutil.copy2(V4+"counts.json",A+"07_Verification/")
+put("99_Internal_only",["INTERNAL_ONLY_Extended_letter_not_for_submission","LpaHORIZON_MR_project_plan_v1.5"])
 for root,_,files in os.walk(A):
     for f in files:
         if f.endswith(".docx"): assert os.path.exists(os.path.join(root,f[:-5]+".pdf")),f

@@ -17,14 +17,14 @@ def set_props(path):
     import docx
     d=docx.Document(path); cp=d.core_properties
     cp.author="Ali Mirza"; cp.last_modified_by="Ali Mirza"; cp.title=cp.title or ""
-    now=datetime.datetime(2026,12,13,16,0,0); cp.created=now; cp.modified=now; cp.revision=1
+    now=datetime.datetime(2026,12,14,16,0,0); cp.created=now; cp.modified=now; cp.revision=1
     cp.comments=""; d.save(path)
 def to_pdf(path):
     subprocess.run(["soffice","--headless","--convert-to","pdf","--outdir",os.path.dirname(path),path],capture_output=True,timeout=180)
 import subprocess
 AI_STATEMENT=("Use of artificial intelligence: An AI assistant (Claude Opus 5.5) was used to write and run the analysis code, check the statistics and draft the text. "
  "The author reviewed the code, outputs and text and takes full responsibility for the content. The AI assistant does not meet authorship criteria and is not an author.")
-TITLE="Genetically Predicted Versus Observed Effects of Pelacarsen on Cardiovascular Events in Lp(a)HORIZON: A Mendelian Randomization Analysis"
+TITLE="Share of the Lifelong Genetic Effect of Lipoprotein(a) Compatible With the Lp(a)HORIZON Pelacarsen Trial Result: A Mendelian Randomization Analysis"
 P_DES=float(DES.iloc[0].p_vs_design); P_DES90=float(DES.iloc[1].p_vs_design)
 DFRAC=EX["design_fraction_primary"]
 FB_LO,FB_HI=EX["fraction_bound_range"]; DFR_LO,DFR_HI=EX["design_fraction_range"]; FE_LO,FE_HI=EX["fraction_est_hi_range"]

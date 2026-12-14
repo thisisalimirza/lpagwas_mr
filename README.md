@@ -1,6 +1,6 @@
-# lpagwas_mr: genetically predicted versus observed effects of pelacarsen in Lp(a)HORIZON
+# lpagwas_mr: share of the lifelong genetic effect of Lp(a) compatible with the Lp(a)HORIZON pelacarsen trial result
 
-Code and derived tables for the research letter *Genetically Predicted Versus Observed Effects of Pelacarsen on Cardiovascular Events in Lp(a)HORIZON: A Mendelian Randomization Analysis* (Ali Mirza, B.S., University of Connecticut School of Medicine).
+Code and derived tables for the research letter *Share of the Lifelong Genetic Effect of Lipoprotein(a) Compatible With the Lp(a)HORIZON Pelacarsen Trial Result: A Mendelian Randomization Analysis* (Ali Mirza, B.S., University of Connecticut School of Medicine).
 
 Repository: https://github.com/thisisalimirza/lpagwas_mr
 
