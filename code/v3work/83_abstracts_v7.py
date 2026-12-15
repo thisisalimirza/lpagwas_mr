@@ -1,0 +1,47 @@
+exec(open("/workspace/lpa-horizon/v4build/v3work/v3_common.py").read())
+import textwrap
+REPO="https://github.com/thisisalimirza/lpagwas_mr"
+nla_title="Share of the Lifelong Genetic Effect of Lp(a) Compatible With the Lp(a)HORIZON Result: A Mendelian Randomization Analysis"
+nla=[("Background/Synopsis",
+ "Lipoprotein(a) [Lp(a)] levels are largely genetically determined, and genetic studies support a causal role for Lp(a) in coronary disease. In Lp(a)HORIZON, pelacarsen lowered Lp(a) by 77.7 percentage points more than placebo at 12 months, but major adverse cardiovascular events (MACE) were not significantly reduced (hazard ratio [HR] 1.02, 95% CI 0.90–1.15)."),
+("Objective/Purpose",
+ "To estimate the share of the lifelong genetic effect of Lp(a) that is compatible with the trial result."),
+("Methods",
+ f"Two-sample Mendelian randomization used UK Biobank Lp(a) associations (n=273,896) and FinnGen release 12 coronary heart disease and stroke associations at 68 LD-clumped LPA-region variants (r²<0.01 within 2 Mb). Estimates were weighted by MACE composition and applied to the trial's time-averaged placebo-adjusted Lp(a) difference (144.1 nmol/L). The share was the observed log HR divided by the predicted lifelong log HR. As illustrative reference points, effects were scaled to trial duration by 0.41, the fraction of the lifelong genetic LDL cholesterol effect seen in trials of about 5 years, and by {OWNR.rho:.2f}, estimated from LDL cholesterol genetics in the same outcome data. All analyses were specified post hoc, after the trial result was known."),
+("Results",
+ f"Per 50 nmol/L higher genetically predicted Lp(a), odds ratios were {CHD.OR_per50:.2f} (95% CI {CHD.OR_per50_lo:.2f}–{CHD.OR_per50_hi:.2f}) for coronary heart disease and {STR.OR_per50:.2f} ({STR.OR_per50_lo:.2f}–{STR.OR_per50_hi:.2f}) for stroke. The observed HR corresponds to a share of {sg(REV['rho_hat'])} (95% CI {sg(REV['rho_lo'])} to {REV['rho_hi']:.2f}) of the lifelong genetic effect. Across {EX['n_fraction_specs']} alternative specifications, the upper 95% limit ranged from {FE_LO*100:.0f}% to {FE_HI*100:.0f}%. The full lifelong effect predicted HR {LIFE.pred_HR:.2f} ({LIFE.lo:.2f}–{LIFE.hi:.2f}), which differed from the observed HR ({pp(LIFE.p_consistency)}). At the 0.41 reference share, genetics predicted an HR of {P.pred_HR:.2f} ({P.lo:.2f}–{P.hi:.2f}), not significantly different from the observed HR ({pp(P.p_consistency)}). At the {OWNR.rho:.2f} reference share, the predicted HR was {OWNP.pred_HR:.2f}."),
+("Conclusion",
+ f"Under the primary model, the upper 95% limit of the share of the lifelong genetic effect compatible with the Lp(a)HORIZON result was about {REV['rho_hi']*100:.0f}%, a model-parameter limit and not a biological ceiling on benefit. The trial cannot distinguish the modest benefit predicted at the 0.41 reference share from no benefit. These estimates depend on assumptions linking lifelong genetic exposure to pharmacological lowering.")]
+nla_body=" ".join(h+": "+t for h,t in nla)
+nla_count=dict(title=words(nla_title),body_with_headings=words(nla_body),body_only=sum(words(t) for _,t in nla))
+nla_count["total_with_title"]=nla_count["title"]+nla_count["body_with_headings"]
+d=new_doc(11)
+para(d,nla_title,size=13).runs[0].bold=True
+para(d,"Ali Mirza, B.S.",space_after=0); para(d,"University of Connecticut School of Medicine, Farmington, CT, USA",italic=True)
+para(d,"Submission: National Lipid Association Scientific Sessions 2027 (Nashville, June 17–20, 2027); original research; category: lipoprotein(a) / genetics.",size=9,italic=True)
+for h,t in nla: para(d,t,bold_lead=h+": ")
+para(d,f"Word count: {nla_count['body_with_headings']} words including section headings ({nla_count['body_only']} without headings); title {nla_count['title']} words; total with title {nla_count['total_with_title']} (limit 400).",size=9,italic=True)
+para(d,"Submission notes (not part of the abstract): generic drug names only; AI use must be disclosed on the form; suggested text: 'An AI assistant, Claude Opus 5.5, was used to write and run the analysis code, produce the figures, check the statistics and draft the text. The author reviewed all code, outputs and text and takes full responsibility for the content.'; financial disclosures: none; no co-authors listed; co-authors, if any, to be confirmed before submission; not an encore; the presenting author must register in person by March 12, 2027.",size=9,italic=True)
+out=V3+"NLA2027_abstract_LpaHORIZON_MR.docx"; d.save(out); set_props(out); to_pdf(out)
+
+esc_title="Share of the lifelong genetic effect of lipoprotein(a) compatible with the result of the Lp(a)HORIZON pelacarsen outcome trial: a mendelian randomisation analysis"
+esc=[("Background",
+ "Lipoprotein(a) [Lp(a)] levels are largely genetically determined, and genetic studies support a causal role for Lp(a) in coronary disease. In Lp(a)HORIZON, pelacarsen lowered Lp(a) by 77.7 percentage points more than placebo at 12 months, but major adverse cardiovascular events (MACE) were not significantly reduced (hazard ratio [HR] 1.02, 95% CI 0.90–1.15; P=0.76)."),
+("Purpose","To estimate the share of the lifelong genetic effect of Lp(a) that is compatible with the trial result."),
+("Methods",f"Two-sample Mendelian randomisation used UK Biobank Lp(a) associations (n=273,896) and FinnGen release 12 coronary heart disease and stroke associations at 68 LD-clumped LPA-region variants (r²<0.01 within 2 Mb). Estimates were weighted by MACE composition and applied to the time-averaged placebo-adjusted Lp(a) difference (144.1 nmol/L). The share was the observed log HR divided by the predicted lifelong log HR. As illustrative reference points, effects were scaled to trial duration by 0.41, the fraction of the lifelong genetic LDL cholesterol effect seen in 5-year trials, and by {OWNR.rho:.2f}, estimated from LDL cholesterol genetics in the same outcome data. All analyses were specified post hoc, after the trial result was known."),
+("Results",f"Per 50 nmol/L higher genetically predicted Lp(a), odds ratios were {CHD.OR_per50:.2f} (95% CI {CHD.OR_per50_lo:.2f}–{CHD.OR_per50_hi:.2f}) for coronary heart disease and {STR.OR_per50:.2f} ({STR.OR_per50_lo:.2f}–{STR.OR_per50_hi:.2f}) for stroke. The observed HR corresponds to a share of {sg(REV['rho_hat'])} (95% CI {sg(REV['rho_lo'])} to {REV['rho_hi']:.2f}) of the lifelong genetic effect. Across {EX['n_fraction_specs']} alternative specifications, the upper 95% limit ranged from {FE_LO*100:.0f}% to {FE_HI*100:.0f}%. At the 0.41 reference share, genetics predicted HR {P.pred_HR:.2f} ({P.lo:.2f}–{P.hi:.2f}), not significantly different from the observed HR ({pp(P.p_consistency)}). At the {OWNR.rho:.2f} reference share, the predicted HR was {OWNP.pred_HR:.2f}."),
+("Conclusions",f"Under the primary model, the upper 95% limit of the share of the lifelong genetic effect compatible with the Lp(a)HORIZON result was about {REV['rho_hi']*100:.0f}%, a model-parameter limit and not a biological ceiling on benefit. The trial cannot distinguish the modest benefit predicted at the 0.41 reference share from no benefit. These estimates depend on assumptions linking lifelong genetic exposure to pharmacological lowering.")]
+esc_body="\n".join(h+": "+t for h,t in esc)
+def lines(width): return sum(len(textwrap.wrap(h+": "+t,width)) for h,t in esc)
+esc_count=dict(title_chars=len(esc_title),body_chars_with_headings=len(esc_body),body_chars_text_only=sum(len(t) for _,t in esc),
+  lines_at_86=lines(86),lines_at_80=lines(80),lines_at_75=lines(75))
+d=new_doc(11)
+p=para(d,esc_title,size=13); p.runs[0].bold=True
+para(d,"Ali Mirza, B.S.",space_after=0); para(d,"University of Connecticut School of Medicine, Farmington, CT, USA",italic=True)
+para(d,"Submission: ESC Congress 2027 (Milan, August 27–30, 2027). Use only if the NLA abstract is not accepted; the two must not be under consideration at the same time.",size=9,italic=True)
+for h,t in esc: para(d,t,bold_lead=h+": ")
+para(d,f"Character count (with spaces): body {esc_count['body_chars_with_headings']:,} including section headings ({esc_count['body_chars_text_only']:,} text only); limit 3,000 characters or 35 lines. Line estimate (each section starting on a new line): {esc_count['lines_at_86']} lines at 86 characters per line (3,000/35), {esc_count['lines_at_80']} at 80 and {esc_count['lines_at_75']} at 75. Title {esc_count['title_chars']} characters (limit 200). Confirm the size percentage in the ESC system preview before submitting.",size=9,italic=True)
+out=V3+"ESC2027_abstract_LpaHORIZON_MR.docx"; d.save(out); set_props(out); to_pdf(out)
+L=json.load(open(V3+"counts_letter.json"))
+json.dump(dict(nla=nla_count,esc=esc_count,letter_v4=L),open(V3+"counts.json","w"),indent=1)
+print(nla_count, esc_count, L)

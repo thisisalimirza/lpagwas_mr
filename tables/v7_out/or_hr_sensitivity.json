@@ -1,0 +1,43 @@
+{
+ "placebo_event_proportion": 0.12076830732292917,
+ "overall_event_proportion": 0.12184571016582552,
+ "primary_OR_treated_as_HR": {
+  "share": -0.07949871093482205,
+  "lo": -0.5899046815267596,
+  "hi": 0.42213142453579994,
+  "lifelong_effect": 0.7806101620156645,
+  "change_in_upper_limit_vs_primary": 0.0
+ },
+ "trial_rate_conversion_placebo": {
+  "share": -0.08916397973849383,
+  "lo": -0.6619775305182573,
+  "hi": 0.4735105120390312,
+  "lifelong_effect": 0.801855598222082,
+  "change_in_upper_limit_vs_primary": 0.05137908750323128
+ },
+ "trial_rate_conversion_overall": {
+  "share": -0.08926292809622031,
+  "lo": -0.6627059279443218,
+  "hi": 0.47403233227483693,
+  "lifelong_effect": 0.8020503395901383,
+  "change_in_upper_limit_vs_primary": 0.051900907739036994
+ },
+ "gwas_case_fraction_conversion": {
+  "share": -0.07837137615274607,
+  "lo": -0.5816992073259923,
+  "hi": 0.41625712790930275,
+  "lifelong_effect": 0.7778740761116054,
+  "k_chd": 1.0153857263087407,
+  "k_stroke": 1.0032916885969991,
+  "case_fraction_chd": 0.113,
+  "case_fraction_stroke": 0.07,
+  "change_in_upper_limit_vs_primary": -0.0058742966264971885
+ },
+ "both_conversions": {
+  "share": -0.08789608698731148,
+  "lo": -0.6525337191070805,
+  "hi": 0.46685121235227306,
+  "lifelong_effect": 0.7993163542593824,
+  "change_in_upper_limit_vs_primary": 0.04471978781647312
+ }
+}

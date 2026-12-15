@@ -20,7 +20,7 @@ Lp(a)HORIZON hazard ratio and compared with the published trial result. Only pub
 - `figures/` all figures (PNG, PDF, SVG). `numbers_ledger.csv` every reported number with its source file.
 - `rerun_kit/` one-command rerun (`bash run_all.sh`) that compares every ledger number. `rerun_kit/data/` holds small row subsets of the public summary statistics (only the rows the analysis reads; see `DATA_TERMS.md`);
   `SHA256SUMS_of_extracts.txt` gives their checksums, and `verify_extracts.py` checks them row by row against the raw downloads.
-- `docs/technical_report.pdf` (and .docx): sensitivity analyses, Methods S1-S14, Tables S1-S16 and Figures S1-S5, cited by the research letter.
+- `docs/technical_report.pdf` (and .docx): sensitivity analyses, Methods S1-S15, Tables S1-S16 and Figures S1-S5, cited by the research letter.
 
 Scripts use absolute paths under `/workspace/lpa-horizon/v4build/`; the rerun kit substitutes its own path automatically.
 Requirements: Python 3.11+ with numpy 2.5.5, pandas 3.1.2, scipy 1.18.1 (python-docx and LibreOffice only for the document
